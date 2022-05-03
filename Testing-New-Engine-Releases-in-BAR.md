@@ -5,6 +5,45 @@ Locate your BAR install folder from the launcher by clicking Open install Direct
 Download the latest testing engine release from: https://github.com/beyond-all-reason/spring/releases
 
 Unzip this engine to BAR/data/engine/[engineversion]/ folder, so it looks like this:
+
 ![image](https://user-images.githubusercontent.com/109391/166442526-c8888088-3804-438c-8686-fdc8f773e26d.png)
 
-Then 
+Then, make a config-dev.json file in BAR/data/config-dev.json, and replace the "engines" with the value of the engine field with [engineversion]
+
+```
+{
+    "title" : "Beyond All Reason",
+    "setups" : [
+        {
+            "package": {
+                "id": "dev-lobby",
+                "display": "Dev Lobby"
+            },
+            "downloads": {
+                "engines" : [ "spring_bar_.BAR105.105.1.1-931-g91ee57e_windows-64-minimal-portable" ]
+            },
+            "no_start_script" : true,
+            "no_downloads" : true,
+            "auto_start": true,
+            "launch": {
+                "start_args" : ["--menu", "rapid://byar-chobby:test"]
+            }
+        }
+    ]
+
+}
+```
+
+
+Also, create and empty devmode.txt file in BAR/data/
+
+Then, make a shortcut to Beyond-all-reason.exe:
+
+![image](https://user-images.githubusercontent.com/109391/166445957-93f12bd9-48c2-4601-9482-580d88f5e530.png)
+
+
+Then, change where the shortcut points to to:
+
+C:\Users\***\AppData\Local\Programs\Beyond-All-Reason\Beyond-All-Reason.exe -c C:/Users/***/AppData/Local/Programs/Beyond-All-Reason/data/config-dev.json
+
+![image](https://user-images.githubusercontent.com/109391/166446072-b4be47ed-a778-46e3-a8e9-ecadcf7c2e13.png)
