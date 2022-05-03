@@ -50,13 +50,13 @@ C:\Users\***\AppData\Local\Programs\Beyond-All-Reason\Beyond-All-Reason.exe -c C
 
 You can then launch the shortcut, which should open up the lobby. Test the features of the new engine by going through the engine testing checklist:
 
-*     Test starting skirmish
-*     Test saving skirmish
-*     Test loading skirmish
-*     Sync test online in engine testing autohost (usually engine testing 14)
-*     Test that barbarians actually do things
-*     Look for any visual bugs or artefacts
-*     Scour infolog for unusual warnings
+* Test starting skirmish
+* Test saving skirmish
+* Test loading skirmish
+* Sync test online in engine testing autohost (usually engine testing 14)
+* Test that barbarians actually do things
+* Look for any visual bugs or artefacts
+* Scour infolog for unusual warnings
 
 
 Also, you can only play online on the ENGINE TESTING autohost. If you do not see it, its probably because you need to enable "show wrong engines" in the Developer tab of the Lobby settings (should now be visible with devmode.txt in place) 
