@@ -97,7 +97,7 @@ Beyond All Reason/engine/ENGINE_DIRECTORY_NAME
 
 }
 ```
-replacing ENGINE_DIRECTORY_HERE with the directory you created in step 2. Not the full path, just the final directory name.
+replacing ENGINE_DIRECTORY_NAME with the directory you created in step 2. Not the full path, just the final directory name.
 
 4. You're all done, now just launch BAR with the launch option -c to specify a config file, and then provide the **full path** to your custom config file. For me this is:
 ```
