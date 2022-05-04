@@ -99,13 +99,15 @@ Beyond All Reason/engine/ENGINE_DIRECTORY_NAME
 ```
 replacing ENGINE_DIRECTORY_NAME with the directory you created in step 2. Not the full path, just the final directory name.
 
-4. You're all done, now just launch BAR with the launch option -c to specify a config file, and then provide the **full path** to your custom config file. For me this is:
+5. Create the file "devmode.txt" in your BAR's root folder. 
+
+5. You're all done, now just launch BAR with the launch option -c to specify a config file, and then provide the **full path** to your custom config file. For me this is:
 ```
 beyondallreason -c /home/user/Documents/Beyond\ All\ Reason/config-dev.json
 ```
 You should of course alter this to fit your configuration, and you may want to put this in a script if you don't want to type it out every time you want to run your dev build.
 
-5. Same as above -- Test the features of the new engine by going through the engine testing checklist:
+6. Same as above -- Test the features of the new engine by going through the engine testing checklist:
 
 * Test starting skirmish
 * Test saving skirmish
