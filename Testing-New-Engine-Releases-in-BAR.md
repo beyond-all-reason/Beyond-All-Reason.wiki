@@ -73,7 +73,7 @@ Also, you can only play online on the ENGINE TESTING autohost. If you do not see
 Beyond All Reason/engine/ENGINE_DIRECTORY_NAME
 ```
 
-3. Create a custom configuration file to point to the new engine version. This can be named anything and live anywhere, I put it in the main BAR directory for sanity. The content should be as follows:
+3. Create a custom JSON configuration file to point to the new engine version. This can be named anything.json and live anywhere, I put it in the main BAR directory for sanity. The content should be as follows:
 ```
 {
     "title" : "Beyond All Reason",
@@ -99,9 +99,9 @@ Beyond All Reason/engine/ENGINE_DIRECTORY_NAME
 ```
 replacing ENGINE_DIRECTORY_NAME with the directory you created in step 2. Not the full path, just the final directory name.
 
-5. Create the file "devmode.txt" in your BAR's root folder. 
+5. Create the empty file "devmode.txt" in your BAR's root folder. 
 
-5. You're all done, now just launch BAR with the launch option -c to specify a config file, and then provide the **full path** to your custom config file. For me this is:
+5. You're all done, now just launch BAR with the launch option -c to specify a config file, and then provide the **full path** to your custom .json config file. For me this is:
 ```
 beyondallreason -c /home/user/Documents/Beyond\ All\ Reason/config-dev.json
 ```
