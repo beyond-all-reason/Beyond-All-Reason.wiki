@@ -119,3 +119,85 @@ You should of course alter this to fit your configuration, and you may want to p
 
 
 Also, you can only play online on the ENGINE TESTING autohost. If you do not see it, its probably because you need to enable "show wrong engines" in the Developer tab of the Lobby settings (should now be visible with devmode.txt in place) 
+
+## Linux instructions
+
+These instructions are for flatpaks. Instructions for appimages will come later, they should more or less be the same though.
+
+Note:- ** You can't use 2 engines at the same time **
+
+Instructions:
+
+Download the latest testing engine release from: https://github.com/beyond-all-reason/spring/releases
+
+Run this command in the terminal:-
+`nano ~/.var/app/info.beyondallreason.bar/data/config-dev.json`
+
+Then paste the following codeblock
+
+`
+    "title" : "Beyond All Reason",
+    "setups" : [
+        {
+            "package": {
+                "id": "dev-lobby",
+                "display": "Dev Lobby"
+            },
+            "downloads": {
+                "engines" : [ "spring_bar_.BAR105.105.1.1-931-g91ee57e_linux-64-minimal-portable" ]
+            },
+            "no_start_script" : true,
+            "no_downloads" : true,
+            "auto_start": true,
+            "launch": {
+                "start_args" : ["--menu", "rapid://byar-chobby:test"]
+            }
+        }
+    ]
+
+}
+`
+Make sure to replace the engine version number with what you downloaded!
+
+Press Ctrl+o,
+Hit enter
+Then hit Ctrl+x
+
+Then run,
+`nano devmode.txt`
+
+Press Ctrl+o,
+Hit enter
+Then hit Ctrl+x
+
+(You can use any text editor that you want to use. I'm just using nano for demonstration purposes)
+
+Next,
+
+Locate your BAR install folder from the launcher by clicking the "Open install Directory" button.
+
+Alternatively, you could execute this command in the terminal
+
+`cd ~/.var/app/info.beyondallreason.bar`
+
+then, go to the data directory and then the engine from there. 
+
+This is where you need to extract the original zip file from earlier.
+
+After extraction, delete or move the folder with the current engine
+
+Test the features of the new engine by going through the engine testing checklist:
+
+* Test starting skirmish
+* Test saving skirmish
+* Test loading skirmish
+* Sync test online in engine testing autohost (usually engine testing 14)
+* Test that barbarians actually do things
+* Look for any visual bugs or artifacts
+* Scour infolog for unusual warnings
+
+That's all :D
+
+
+
+
