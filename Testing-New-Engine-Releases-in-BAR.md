@@ -134,8 +134,7 @@ Run this command in the terminal:-
 `nano ~/.var/app/info.beyondallreason.bar/data/config-dev.json`
 
 Then paste the following codeblock
-
-`
+```
     "title" : "Beyond All Reason",
     "setups" : [
         {
@@ -156,7 +155,7 @@ Then paste the following codeblock
     ]
 
 }
-`
+```
 Make sure to replace the engine version number with what you downloaded!
 
 Press Ctrl+o,
