@@ -179,7 +179,7 @@ Alternatively, you could execute this command in the terminal
 
 `cd ~/.var/app/info.beyondallreason.bar`
 
-then, go to the data directory and then the engine from there. 
+then, go to the data directory and then the engine directory from there. 
 
 This is where you need to extract the original zip file from earlier.
 
