@@ -181,9 +181,9 @@ Alternatively, you could execute this command in the terminal
 
 then, go to the data directory and then the engine directory from there. 
 
-This is where you need to extract the original zip file from earlier.
+This is where you need to extract the original 7z file from earlier.
 
-After extraction, delete or move the folder with the current engine
+After extraction, delete or move the contents of the current engine folder and replace it with the contents of the folder from the extracted 7z file.
 
 Test the features of the new engine by going through the engine testing checklist:
 
