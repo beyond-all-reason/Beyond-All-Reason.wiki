@@ -19,3 +19,5 @@ From [https://studio.zerobrane.com/](https://studio.zerobrane.com/)
 ### Validate the lua syntax of any changes you make by clicking on the Execute button [F6]
 
 ### Set menu item `Project/Lua Interpreter` to `Lua`
+
+### Set up autocompletion of Spring API and unitDef's with: [https://github.com/beyond-all-reason/ZBStudioAPI](https://github.com/beyond-all-reason/ZBStudioAPI)
