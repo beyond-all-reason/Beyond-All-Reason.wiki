@@ -1,3 +1,9 @@
+## OBSOLETE
+
+This method is clunky and deprecated compared using the https://github.com/beyond-all-reason/bar_debug_launcher instead.
+
+Its only left here for documenting on how to edit the launcher's config.json.
+
 ## Windows Instructions
 
 Locate your BAR install folder from the launcher by clicking Open install Directory:
