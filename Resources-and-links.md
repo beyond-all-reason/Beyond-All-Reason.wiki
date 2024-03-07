@@ -1,9 +1,9 @@
-[https://beyond-all-reason.github.io/spring/guides](Recoil documentation)
+[Recoil documentation](https://beyond-all-reason.github.io/spring/guides)
 
-[https://springrts.com/wiki/Gamedev:Main](Old spring gamedev references)
+[Old spring gamedev references](https://springrts.com/wiki/Gamedev:Main)
 
-[https://springrts.com/wiki/Lua:Main](Old Spring Lua documentation)
+[Old Spring Lua documentation](https://springrts.com/wiki/Lua:Main)
 
-[https://github.com/beyond-all-reason/OBJ2S3O](Obj2S3O)
+[Obj2S3O](https://github.com/beyond-all-reason/OBJ2S3O)
 
-[https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755](Campaign documentation)
+[Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
