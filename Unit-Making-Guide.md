@@ -4,6 +4,15 @@ Very draft, for now mostly a list of facets, many of these need to be expanded i
 Ideally this should end up as more 'how to do it right' rather than 'this is how to find if you did it wrong'. Modelling in particular needs a huge writeup on considerations and practicalites.
 
 
+To add later:
++ Design guidelines, both role and visual.
++ Initial balance considerations.
++ Modelling specifics
++ Loads of other things
++ List of where X file actually is/what it does and why it matters
++ List of outdated unitdef entries that should be linted out of new units
+
+
 # Hornet's Patent Unit Finalising Checklist
 
 ### Modelling:
