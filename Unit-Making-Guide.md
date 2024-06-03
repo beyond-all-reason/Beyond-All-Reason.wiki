@@ -24,7 +24,7 @@ To add later:
 * Does it have/need tracks?
 * weapon names unique and sensible? correct target categories set?
 * Is unit in all the correct categories?
-* Movedef correct and added to the list in the movedef file
+* Movedef correct and added to the list in the movedef file?
 * Armour defined correctly?
 
 ### Animation:
