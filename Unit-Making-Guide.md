@@ -56,7 +56,7 @@ This file defines the unit stats and properties, as well as references other fil
 
 A slightly outdated list of all unit defs can be found here on the old engine wiki: [springrts.com/wiki/Gamedev:UnitDefs](https://springrts.com/wiki/Gamedev:UnitDefs), our current version has renamed many if not all of these parameters to their lua game side equivalent unifying them (apart from captilization).
 
-## UnitDef
+# UnitDef
 
 The general Structure of a UnitDef file is that you are to return a lua table containing tables of Unit Params that are keyed via the Unit's internal name.
 This file is a valid lua script, as such you can preform actual lua code in there, and even make some engine synced reads, to generate a Unit to your specifications, tho most often such setting based changes are done via BAR.sdd/gamedata/alldefs_post.
@@ -69,7 +69,7 @@ return {
 }
 ```
 
-## Modeling
+# Modeling
 
 Bar models are stored in a proprietary file format, `.S3O`, but we also support (wip) the `.DAE` file format for skinned meshes.<br>
 S3O stores and defines not only the meshe (3d model), but also:
@@ -79,6 +79,37 @@ S3O stores and defines not only the meshe (3d model), but also:
 	Unit Normals unfortunately need to be pointed to in the Unit Def file in the Custom Params
 
 TODO: write how to use these tools: starting from a unit sketch, to a blockout, to finalizing the mesh, to texturing.
+
+# Animation
+
+BAR's Animations are more than cosmetic, they are a part of the simulation. And some unit hitboxes may be model accurate rather than an encapsulating primitive shape.<br>
+A Unit's animation script affects the following parts of the simulation:
+- Provides a weapon's aim position, fire position.<br>
+IT may also even delay an attack (g.g to wait for turret rotation) or prevent it for additional constraint.<br>
+Some Weapons can be set up to care for the model's orinatation.
+- Defines if a unit is capable of currently building, or for factories defining where they build a unit.
+- Firing off not only special effects but also actual attacks.
+- Some collision points may be attached to animated points.
+In addition COB animations can upcall to synced LUA gadget space for other effects or information (LUS may natively call synced LUA functions)
+
+## BOS (COB):
+
+**.BOS** is our proprietary animating language, it is based of decyphering old Total Anihilation games. It is more limited but still very capable and useful.<br>
+Everything in BOS is an int, from variables to unit pieces being referenced starting from 0, to rotations and positions being multiplied by massive constants to achive our needed level of accuracy. It does not feature Arrays but our compiler is capable of using headers as well as conditional defines to achive some level of modularity and reusability between diffrent units.
+<br>
+**BOS** needs to be compiled into **COB** (**CO**mipled **BOS**)
+
+## BOS documentation
+
+The following are some useful resources for animating a Unit for BAR or the spring game engine:
+- An old Tauverse website: https://units.tauniverse.com/tutorials/tadesign/tadesign/bosdesc.htm
+- Old Spring Wiki:<br>
+	https://springrts.com/wiki/Animation-CobOverview<br>
+	https://springrts.com/wiki/Animation-CobCallins<br>
+	https://springrts.com/wiki/Animation-CobAnimation<br>
+	There is more subcategories on the old spring wiki, Under the **Animation of units**, **COB Animations (Antiquated)**:<br>
+	- https://springrts.com/wiki/Animation-CobAnimation 
+
 
 ***
 
