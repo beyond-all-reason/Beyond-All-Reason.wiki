@@ -16,7 +16,7 @@ You will need [BAR](https://github.com/beyond-all-reason/Beyond-All-Reason) and 
 
 ### Linux
 
-You can roughly follow the following procedure, assuming you use `~./spring/` as datadir (that's optional, you can use the dir you prefer):
+You can roughly follow the following procedure, assuming you use `~./spring` as datadir (that's optional, you can use the dir you prefer):
 
 * `git clone https://github.com/beyond-all-reason/Beyond-All-Reason` and rename as ~/.spring/games/BAR.sdd
 * `git clone https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
@@ -26,7 +26,7 @@ You can roughly follow the following procedure, assuming you use `~./spring/` as
 
 Now you are ready to launch with the lobby as well:
 
-* Run the engine as `./spring -isolation -write-dir ~/.spring/ -fullscreen -menu 'BYAR Chobby $VERSION'`, that should open the lobby.
+* Run the engine as `./spring -isolation -write-dir ~/.spring -fullscreen -menu 'BYAR Chobby $VERSION'`, that should open the lobby.
 * Go to `Settings > Developer > Singleplayer` and select `Beyond All Reason Dev`.
 
 ### Windows
