@@ -10,13 +10,13 @@ Use this is you just want to run with precompiled versions provided by the devel
 
 In case you compiled your own version, you can use this procedure to run dev bar+chobby+engine directly without a launcher (can be used with downloaded versions as well, but for that probably better to use the launchers).
 
-You can run using `<enginebinary> -isolation -write-dir <yourdatadir> -fullscreen -menu byar-chobby.sdd` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your <datadir>/games/ folder.
+You can run using `<enginebinary> -isolation -write-dir <yourdatadir> -fullscreen -menu 'BYAR Chobby $VERSION'` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your <datadir>/games/ folder.
 
 You will need [BAR](https://github.com/beyond-all-reason/Beyond-All-Reason) and [BYAR-Chobby](https://github.com/beyond-all-reason/BYAR-Chobby) enabled for devmode, check their github pages for more info if you have any doubts. It's very well explained there.
 
 ### Linux
 
-You can roughly follow the following procedure:
+You can roughly follow the following procedure, assuming you use `~./spring/` as datadir (that's optional, you can use the dir you prefer):
 
 * `git clone https://github.com/beyond-all-reason/Beyond-All-Reason` and rename as ~/.spring/games/BAR.sdd
 * `git clone https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
@@ -26,7 +26,7 @@ You can roughly follow the following procedure:
 
 Now you are ready to launch with the lobby as well:
 
-* Run the engine as `./spring -isolation -write-dir ~/.spring/ -fullscreen -menu byar-chobby.sdd`, that should open the lobby.
+* Run the engine as `./spring -isolation -write-dir ~/.spring/ -fullscreen -menu 'BYAR Chobby $VERSION'`, that should open the lobby.
 * Go to `Settings > Developer > Singleplayer` and select `Beyond All Reason Dev`.
 
 ### Windows
@@ -40,7 +40,7 @@ For windows it should work similarly:
 * Place BYAR-Chobby.sdd inside the `games` folder as well.
 * Edit devmode.txt inside your data dir, save it.
 * Make sure the game runs as `spring.exe -fullscreen`
-* Run the game as `spring.exe -isolation -write-dir <yourdatadir> -fullscreen -menu byar-chobby.sdd`
+* Run the game as `spring.exe -isolation -write-dir <yourdatadir> -fullscreen -menu 'BYAR Chobby $VERSION'`
 * Open the `Settings/Developer` tab and in the `Singleplayer` option choose `Beyond All Reason Dev`
 
 ## OBSOLETE: Editing launcher config files
