@@ -1,4 +1,49 @@
-## OBSOLETE
+## Using the debug launcher
+
+Check https://github.com/beyond-all-reason/bar_debug_launcher
+
+The debug launcher is great for picking whatever engine version you have available to launch.
+
+Use this is you just want to run with precompiled versions provided by the developers.
+
+## Using a local version directly
+
+In case you are compiling your own version, you can use this procedure (can be used with downloaded versions as well, but for that probably better to use the launchers).
+
+You can run using `<enginebinary> -fullscreen --menu rapid://byar-chobby.sdd` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your <datadir>/games/ folder.
+
+You will need [BAR](https://github.com/beyond-all-reason/Beyond-All-Reason) and [BYAR-Chobby](https://github.com/beyond-all-reason/BYAR-Chobby) enabled for devmode, check their github pages for more info if you have any doubts. It's very well explained there.
+
+### Linux
+
+You can roughly follow the following procedure:
+
+* `git https://github.com/beyond-all-reason/Beyond-All-Reason` and rename as ~/.spring/games/BAR.sdd
+* `git https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
+* Then `touch ~/.spring/devmode.txt`
+* If you never run it like this you will need to get some maps as well and put them inside `~/.spring/maps/`. You can take them from your launcher datafolder.
+* Now make sure you can run the engine using `./spring -fullscreen` directly, select a game, a map, and an AI and run skirmish.
+
+Now you are ready to launch with the lobby as well:
+
+* Run the engine as `./spring -fullscreen --menu rapid://byar-chobby.sdd`, that should open the lobby.
+* Go to `Settings > Developer > Singleplayer` and select `Beyond All Reason Dev`.
+
+### Windows
+
+**untested!**
+
+For windows it should work similarly:
+
+* Find the datadir spring uses when run directly, likely not the same as the launcher.
+* Place BAR.sdd inside the `games` folder.
+* Place BYAR-Chobby.sdd inside the `games` folder as well.
+* Edit devmode.txt inside your data dir, save it.
+* Make sure the game runs as `spring.exe -fullscreen`
+* Run the game as `spring.exe -fullscreen --menu rapid://byar-chobby.sdd`
+* Open the `Settings/Developer` tab and in the `Singleplayer` option choose `Beyond All Reason Dev`
+
+## OBSOLETE: Editing launcher config files
 
 This method is clunky and deprecated compared using the https://github.com/beyond-all-reason/bar_debug_launcher instead.
 
