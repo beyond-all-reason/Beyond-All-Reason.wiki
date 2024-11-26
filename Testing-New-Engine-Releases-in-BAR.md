@@ -8,7 +8,7 @@ Use this is you just want to run with precompiled versions provided by the devel
 
 ## Using a local version directly
 
-In case you are compiling your own version, you can use this procedure (can be used with downloaded versions as well, but for that probably better to use the launchers).
+In case you compiled your own version, you can use this procedure to run dev bar+chobby+engine directly without a launcher (can be used with downloaded versions as well, but for that probably better to use the launchers).
 
 You can run using `<enginebinary> -fullscreen --menu rapid://byar-chobby.sdd` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your <datadir>/games/ folder.
 
@@ -18,8 +18,8 @@ You will need [BAR](https://github.com/beyond-all-reason/Beyond-All-Reason) and 
 
 You can roughly follow the following procedure:
 
-* `git https://github.com/beyond-all-reason/Beyond-All-Reason` and rename as ~/.spring/games/BAR.sdd
-* `git https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
+* `git clone https://github.com/beyond-all-reason/Beyond-All-Reason` and rename as ~/.spring/games/BAR.sdd
+* `git clone https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
 * Then `touch ~/.spring/devmode.txt`
 * If you never run it like this you will need to get some maps as well and put them inside `~/.spring/maps/`. You can take them from your launcher datafolder.
 * Now make sure you can run the engine using `./spring -fullscreen` directly, select a game, a map, and an AI and run skirmish.
