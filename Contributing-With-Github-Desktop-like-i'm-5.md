@@ -5,7 +5,8 @@ It is split into two parts, **the inital setup that you should only ever need to
 
 ## TABLE OF CONTENTS
 ### [1. Setting Up w/ Github Desktop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop>)
-### [2. Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
+### [2. Useful Tools](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)
+### [3. Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
 
 <br><br><br>
 
@@ -75,7 +76,29 @@ If you go into singleplayer now, it will show the version as **`BAR $VERSION`** 
 If the **update** is shown as missing, it means your file structure is wrong somewhere.<br>
 <br>
 Launch the game, press enter, and type `/widgetselector` to add a widget selector to your **`F11`** key. Search for `Auto Cheat` and enable it.<br>
-Now enjoy your local dev enviroment.
+Now enjoy your local dev enviroment.<br>
+
+<br><br><br>
+
+***
+
+# Useful Tools and links
+
+## [[Visual Studio Code]](https://code.visualstudio.com/download)
+
+The game side code, not engine, is writen primarly in **LUA** and **OpenGL**.<br>
+VSCode can support markdown (colored highlighting) for both of these via extensions.<br>
+These extensions can be downloaded and installed using the build in market for free, we recommend:
+
+- Lua, BY sumneko, Lua Language Server coded by Lua
+
+To best use this Editor:<br>
+`-   `right click on your BAR.sdd folder, and press the new option: **`Open with Code`**.<br>
+`-or-`In Github Desktop go to **`Repository`** in the top bar, and **`Open in Visual Studio Code`**.<br>
+
+<br><br><br>
+
+***
 
 # Contribution Loop
 
