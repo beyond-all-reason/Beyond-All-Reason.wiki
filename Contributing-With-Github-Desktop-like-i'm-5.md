@@ -1,7 +1,8 @@
 # Introduction
 
 This guide aims to explain the two core parts of contributing to the bar game as simply and in a step by step method as possible.<br>
-It is split into two parts, **the inital setup that you should only ever need to do once**, and the repeatable contribution loop.
+It is split into two parts, **the inital setup that you should only ever need to do once**, and the repeatable contribution loop.<br>
+<sub>*and Useful Tools.</sub>
 
 ## TABLE OF CONTENTS
 ### [1. Setting Up w/ Github Desktop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop>)
@@ -102,7 +103,32 @@ To best use this Editor:<br>
 
 ## Basic loop
 
-todo: mention starting with a branch, making many commits, squshing them to clean up the history once ready, and then making the pr.
+**Branches.**<sub>One per fix/idea/addition</sub><br>
+Each fix, idea, or addition should be on a New, appropriately named, Seperate Branch.<br>
+Branches has a button in the middle of the Top Bar of Github Desktop.
+<br>
+**Commits.**<br>
+To commit is to save your saves as a checkpoint that you can go back to.<br>
+This can be done via the commit button in the bottom left of Github Desktop,<br>commiting any checked files, individual lines can be selected/unselected in the file preview.<br>
+You should make a commit for every small milestone or checkpoint state that you thing you may wish to go back to in the future.
+Or for every set of changes you think you may wish to undo. These commits should typically leave the code functional<br>
+<br>
+**Push.**<br>
+To Push it to put your local work on the online version of your repo.<br>
+The Push Button will be in the Top Bar to the right of the Branches Button.<br>
+You should Push when a feature is complete, or when you wish for someone to view your current progress, or when you are uncomfortable with keeping something only on your local machine, e.g. something that you might work on over several days.<br>
+But you may also push as often as you commit. It is up to you.
+<br>
+**Squshing.**<br>
+Squshing turns several commits into one. This helps you maintain a clean commit history by compressing many small milestones into noteworthy feats, or by helping you hide last minute ammends that you needed to make to commit.
+To squish: switch the right panel to History, and select two or more commits and rightclick.<br>
+Shift + Click: selects all between A and B, CTRL + Click: adds/removes click to selection.
+<br>
+**Pull Request.**<br>
+A pull request is requesting for a set of work to be moved from one brach to another.<br>
+We typically make pull requests from our fork's branches to BAR (orgin's) master branches, to have them be added to the game.<br>
+A pending pr will one day (hopefully) get reviewed, and feedback provided, or if adequate and functional merged and added to the game. After this it will most likely be safe to delete the branch.
+
 
 ### Branches
 
