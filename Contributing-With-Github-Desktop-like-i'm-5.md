@@ -3,6 +3,12 @@
 This guide aims to explain the two core parts of contributing to the bar game as simply and in a step by step method as possible.<br>
 It is split into two parts, **the inital setup that you should only ever need to do once**, and the repeatable contribution loop.
 
+## TABLE OF CONTENTS
+### [1. Setting Up w/ Github Desktop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop>)
+### [2. Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
+
+<br><br><br>
+
 ***
 
 # Setup w/ GITHUB DESKTOP
@@ -39,19 +45,18 @@ Then go to the `data` folder (via launcher landing point), and then create two t
 - A folder named `games`
 
 In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not to be missread as `ssd`.<br>
-Keep the file browser open, and Navigate back to Github Desktop.<br>
 
 In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
-And then select your Fork of the Beyond All Reason Reposatory. This will take a few minutes.<br>
+In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
+**Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path that github desktop may have added.<br>
+<sub>This will take a few minutes.<br></sub>
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="400">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="400"><br>
 <sub>Graphics Design is my passion</sub>
 <br>
+If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`, drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder. When Github Desktop complaints point it to the only `BAR.sdd` folder.<br>
 <br>
-Back in your File Explorer, Github Desktop created an extra `Beyond-All-Reason` folder that the game won't like.<br>
-Rename The `Beyond-All-Reason` folder to `BAR.sdd` like its parent, and then drag it out so that it merges.<br>
-This is as to remove it without accidentally missing the hidden `.git` file.<br>
-Back to Github Desktop to point it to the parent BAR.sdd folder. There will be a locate button.
+You will need to set your singleplayer to Dev mode in the developer settings in game. (next step)
 
 ## 4. In Game Dev Mode
 
