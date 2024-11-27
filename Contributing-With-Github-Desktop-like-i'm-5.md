@@ -54,11 +54,9 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 
 In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
 In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
-**Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path that github desktop may have added.<br>
-<sub>This will take a few minutes.<br></sub>
+- **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path.
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="380">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380"><br>
-<sub>Graphics Design is my passion</sub>
 <br>
 If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`,<br>
 then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
@@ -101,6 +99,23 @@ To best use this Editor:<br>
 ***
 
 # Contribution Loop
+
+## Basic loop
+
+todo: mention starting with a branch, making many commits, squshing them to clean up the history once ready, and then making the pr.
+
+### Branches
+
+Your reposatory has something called Branches, you should make a branch for every individual idea, addition, or fix.<br>
+You don't want to be working on your master branch, sometimes called main. This is as instead each branch will be something you might delete if it is no longer need after it is merged into the game.<br>
+<br>
+To create a Branch, press the **`Current Branch`** button,<br>
+it will have the name of the current branch under it so might say "current branch master"<br>
+<br>
+Then press **`New Branch`**, and give it a name that vagely describes the feature, idea, or fix, or don't.
+
+### Commits
+
 
 todo: due time constraints.
 mention to make new branches to work on, commiting, squshing commits, pushing, updating from master and making a pull request.
