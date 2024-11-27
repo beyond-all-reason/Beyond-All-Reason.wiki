@@ -17,11 +17,15 @@ You will need a **github** account, make sure you are signed in, and if you don'
 
 ## 1. Creating a Fork
 
-You will now create your own online copy of the game, to do some press this link:<br>
+You will now create your own online copy of the game, to do so, press this link:<br>
 https://github.com/beyond-all-reason/Beyond-All-Reason/fork
 <br><br>
-This copy you are allowed to edit, and it is from it that you will make requests to add back to the core game reposatory.<br>
-It is reffered to as a FORK, it is a copy that refrences the orginal game, and as such can easily be updated or request to update its parent.<br>
+This copy you are allowed to edit, and it is from it that you will make requests to add back to the core game reposatory (copy of game files).<br>
+It is reffered to as a FORK, it is a copy that is aware of the orginal files that it is copied from, and as such:
+
+- It can be easily updated to recive the same changes as its parent.
+- It can easily make **`Pull Requests`**, **PR**s for short, to update its parent copy with your changes and additions.
+
 More on how to do this and how to use this fork later.<br>
 <br>
 
@@ -31,15 +35,16 @@ Next you will need to download and install Github Desktop, you can do so here:<b
 https://desktop.github.com/download/
 <br><br>
 This is a client UI that will make using Git a lot easier, as git itself offers a lot, and is command line based.<br>
-Git is used to save your changes in versioned increments so that you can return to them later.<br>
+Git is used to save your changes in versioned increments so that you can return to them later if things don't work out.<br>
 As well as to backup your work online, and more easily colabarate on the same mutli file project with other.
 
 ## 3. Preparring your local files
 
-Now you will make a local copy of your online fork, so that your game can read it, and so that Github Desktop can acknowledge the changes you make.<br>
+Now you will make a local copy of your online fork, so that your game can read it, and so that Github Desktop can see the changes you make.<br>
 <Br>
-Open Your File Browser, and navigate to your game's folder (you can do so via the game launcher if you don't know where you saved it)<br>
-Then go to the `data` folder (via launcher landing point), and then create two things:<br>
+Open Your File Browser, and navigate to your game's folder.<br>
+<sub>(you can do so via the game launcher if you don't know where you saved it)</sub><br>
+Then go to the `data` folder <sub>(the launcher's landing point)</sub>, and then create two things:<br>
 
 - A textfile named `devmode`, or `devmode.txt` if you can see file extensions
 - A folder named `games`
@@ -50,17 +55,19 @@ In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and
 In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
 **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path that github desktop may have added.<br>
 <sub>This will take a few minutes.<br></sub>
-<img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="400">
-<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="400"><br>
+<img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="380">
+<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380"><br>
 <sub>Graphics Design is my passion</sub>
 <br>
-If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`, drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder. When Github Desktop complaints point it to the only `BAR.sdd` folder.<br>
+If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`,<br>
+then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
+Lastly, when Github Desktop complaints point it to the only `BAR.sdd` folder.<br>
 <br>
 You will need to set your singleplayer to Dev mode in the developer settings in game. (next step)
 
 ## 4. In Game Dev Mode
 
-Launch the game as normal, leave the launcher config as normal set to `Alpha`.<br>
+Launch the game as normal, leave the launcher config as normal, set to `Alpha`.<br>
 You will now see a new tab in the Settings panel, Open this `Developer` Settings Tab.<br>
 Near the bottom set `Singleplayer` to `Beyond All Reason Dev`.<br>
 <br>
