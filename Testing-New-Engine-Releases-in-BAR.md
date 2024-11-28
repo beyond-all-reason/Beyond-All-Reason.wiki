@@ -22,7 +22,7 @@ You can roughly follow the following procedure, assuming you use `~./spring` as 
 * `git clone https://github.com/beyond-all-reason/BYAR-Chobby` and rename as ~/.spring/games/BYAR-Chobby.sdd
 * Then `touch ~/.spring/devmode.txt`
 * If you never run it like this you will need to get some maps as well and put them inside `~/.spring/maps/`. You can take them from your launcher datafolder.
-* Now make sure you can run the engine using `./spring -fullscreen` directly, select a game, a map, and an AI and run skirmish.
+* Now make sure you can run the engine using `./spring -isolation -write-dir ~/.spring  -fullscreen` directly, select a game, a map, and an AI and run skirmish.
 
 Now you are ready to launch with the lobby as well:
 
@@ -39,7 +39,7 @@ For windows it should work similarly:
 * Place BAR.sdd inside the `games` folder.
 * Place BYAR-Chobby.sdd inside the `games` folder as well.
 * Edit devmode.txt inside your data dir, save it.
-* Make sure the game runs as `spring.exe -fullscreen`
+* Make sure the game runs as `spring.exe -isolation -write-dir <yourdatadir> -fullscreen`
 * Run the game as `spring.exe -isolation -write-dir <yourdatadir> -fullscreen -menu 'BYAR Chobby $VERSION'`
 * Open the `Settings/Developer` tab and in the `Singleplayer` option choose `Beyond All Reason Dev`
 
