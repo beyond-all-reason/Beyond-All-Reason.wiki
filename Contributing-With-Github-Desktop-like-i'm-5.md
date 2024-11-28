@@ -16,6 +16,7 @@ It is split into two parts, **the inital setup that you should only ever need to
 # Setup w/ GITHUB DESKTOP
 
 You will need a **github** account, make sure you are signed in, and if you don't have one create one now.<br>
+<br>
 
 ## 1. Creating a Fork
 
@@ -39,7 +40,8 @@ https://desktop.github.com/download/
 <br><br>
 This is a client UI that will make using Git a lot easier, as git itself offers a lot, and is command line based.<br>
 Git is used to save your changes in versioned increments so that you can return to them later if things don't work out.<br>
-As well as to backup your work online, and more easily colabarate on the same mutli file project with other.
+As well as to backup your work online, and more easily colabarate on the same mutli file project with other.<br>
+<br>
 
 ## 3. Preparring your local files
 
@@ -60,16 +62,18 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 - **[Returning Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#returning-github-dekstop-user)**
 - **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
 
+<br><br><br>
+
 ***
 
 ### New Github Desktop User
 
 If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
-- Select your fork of the reposatory: "`your_name/Beyond-All-Reason`", and press `Clone ---`.<br>
-- Set the Path to your **`BAR.sdd`** folder, ** But make sure to remove any trailing '`\Beyond-All-Reason`'**.
+- Select your fork of the reposatory: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
+- Set the Path to your **`BAR.sdd`** folder, **But make sure to remove any trailing '`\Beyond-All-Reason`'**.
 
-<img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" height="380">
-<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380">
+<img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" width="500">
+<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="400">
 
 <br><br>
 Your download should look something like this, Good Job!<br>
@@ -97,6 +101,7 @@ Your download should look something like this, Good Job!<br>
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="380">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380"><br>
 <br>
+
 - **Afterwards Select:** "To Contribute to the parent project".<br>
 
 **Next Step**
@@ -114,7 +119,11 @@ If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, renam
 then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
 Lastly, when Github Desktop complaints point it to the only `BAR.sdd` folder.<br>
 <br>
-You will need to set your singleplayer to Dev mode in the developer settings in game. (next step)
+To verify Your File Path, you should be able to find the following structure:<br>
+`C:\ [..] \Beyond-All-Reason\data\games\BAR.sdd\.github`<br>
+<br>
+If you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing. Then verify that the folder you think your BAR is in is the one that BAR has been updating to and using. To do so open the folder via the launcher.
+
 
 <br><br><br>
 
@@ -141,6 +150,25 @@ See Next: [Basic Contribution Loop](<https://github.com/beyond-all-reason/Beyond
 ***
 
 # Useful Tools and links
+
+## Useful Commands And Widgets
+
+If you haven't previously enabled the widget selector and auto cheat, you can do so as such:<br>
+In a game match, press enter and write: `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
+Next Search for `Auto Cheat` and enable it. This will automatically run the `/autocheat` command in your singleplayer dev<br>
+
+### Useful commands:
+
+**Press Enter, and write any of the following.** it mostly doesn't matter if you the normal ui crashed or not.
+<br>`/cheat` : enables cheats.
+<br>`/nocost` : disables build costs, both time and resource, breaks some minor things.
+<br>`/give resourcecheat` : gives a resource generator and storage so that units still take time to build.
+<br>`/give internal_unit_name` : spawns in a unit at mouse cursor
+<br>`/give [amount] unit [team]` : above + amount, teams start at 0, zero being most likely you, in a 1v1 team 2 is gaia
+<br>`/luarules reload` : force restart game rules in case they broke
+<br>`/luaui reload` : restart the ui
+
+
 
 ## [[Visual Studio Code]](https://code.visualstudio.com/download)
 
