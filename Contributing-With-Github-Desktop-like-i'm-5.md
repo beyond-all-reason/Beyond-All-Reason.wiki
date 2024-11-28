@@ -58,8 +58,8 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 
 ### Downloading Your Fork:
 
-- **[New Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#new-github-dekstop-user)**
-- **[Returning Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#returning-github-dekstop-user)**
+- **[New Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#new-github-desktop-user)**
+- **[Returning Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#returning-github-desktop-user)**
 - **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
 
 <br><br><br>
@@ -72,8 +72,8 @@ If you are a new user you will have a List of Your Repostatories on the Left Hal
 - Select your fork of the reposatory: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
 - Set the Path to your **`BAR.sdd`** folder, **But make sure to remove any trailing '`\Beyond-All-Reason`'**.
 
-<img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" width="500">
-<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="400">
+<img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" width="490">
+<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390">
 
 <br><br>
 Your download should look something like this, Good Job!<br>
@@ -98,8 +98,8 @@ Your download should look something like this, Good Job!<br>
 - In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
 - In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
 - **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path.
-<img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="380">
-<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380"><br>
+<img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" width="490">
+<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390"><br>
 <br>
 
 - **Afterwards Select:** "To Contribute to the parent project".<br>
@@ -142,8 +142,8 @@ If the **update** is shown as missing, it means your file structure is wrong som
 Launch the game, press enter, and type `/widgetselector` to add a widget selector to your **`F11`** key. Search for `Auto Cheat` and enable it.<br>
 Now enjoy your local dev enviroment.<br>
 <br>
-See Next: [Useful Tools, Links, & Commands](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)<br>
-See Next: [Basic Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
+See Next: [Useful Tools, Links, & Commands](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links) <br>
+See Next: [Basic Contribution Loop](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop)
 
 <br><br><br>
 
@@ -156,6 +156,7 @@ See Next: [Basic Contribution Loop](<https://github.com/beyond-all-reason/Beyond
 If you haven't previously enabled the widget selector and auto cheat, you can do so as such:<br>
 In a game match, press enter and write: `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next Search for `Auto Cheat` and enable it. This will automatically run the `/autocheat` command in your singleplayer dev<br>
+<br>
 
 ### Useful commands:
 
@@ -167,8 +168,7 @@ Next Search for `Auto Cheat` and enable it. This will automatically run the `/au
 <br>`/give [amount] unit [team]` : above + amount, teams start at 0, zero being most likely you, in a 1v1 team 2 is gaia
 <br>`/luarules reload` : force restart game rules in case they broke
 <br>`/luaui reload` : restart the ui
-
-
+<br>
 
 ## [[Visual Studio Code]](https://code.visualstudio.com/download)
 
