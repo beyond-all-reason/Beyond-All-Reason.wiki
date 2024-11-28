@@ -24,7 +24,7 @@ You will now create your own online copy of the game, to do so, press the follow
 And tick "**Copy the** `master` **branch only**".<br>
 Create Fork: https://github.com/beyond-all-reason/Beyond-All-Reason/fork
 <br><br>
-This copy you are allowed to edit, and it is from it that you will make requests to add back to the core game reposatory (copy of game files).<br>
+This copy you are allowed to edit, and it is from it that you will make requests to add back to the core game repository (copy of game files).<br>
 It is reffered to as a FORK, it is a copy that is aware of the orginal files that it is copied from, and as such:
 
 - It can be easily updated to recive the same changes as its parent.
@@ -69,7 +69,7 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 ### New Github Desktop User
 
 If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
-- Select your fork of the reposatory: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
+- Select your fork of the repository: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
 - Set the Path to your **`BAR.sdd`** folder, **But make sure to remove any trailing '`\Beyond-All-Reason`'**.
 
 <img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" width="490">
@@ -95,8 +95,8 @@ Your download should look something like this, Good Job! (this may take a few mi
 
 ### Returning Github Desktop User
 
-- In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
-- In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
+- In Github Desktop Press the **`Current repository`** Button, then **`Add`**, and **`clone`**.<br>
+- In the Clone menu: select your Fork of the Beyond All Reason Repository, and set your path to your **`BAR.sdd`** folder.<br>
 - **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path.
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" width="490">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390"><br>
@@ -188,7 +188,7 @@ These extensions can be downloaded and installed using the build in market for f
 
 To best use this Editor:<br>
 `-   `right click on your BAR.sdd folder, and press the new option: **`Open with Code`**.<br>
-`-or-`In Github Desktop go to **`Repository`** in the top bar, and **`Open in Visual Studio Code`**.<br>
+`-or-`In Github Desktop go to **`Repository`** in the top menu bar, and **`Open in Visual Studio Code`**.<br>
 
 <br><br><br>
 
@@ -212,7 +212,7 @@ To best use this Editor:<br>
     **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Changes Panel in Github Desktop.<br>
 
 2. **Push:**<br>
-    How often you push is up to you, but if you push before the thing is ready it will make squishing a bit akward (socially, not practically), as you will have to force push which alters published history, tho it is nothing to fear.<br>
+    How often you push is up to you, but if you push before the thing is ready it will make **squishing** (next step) a bit akward (socially, not practically), as you will have to force push which alters published history, tho it is nothing to fear.<br>
     You should aim to Push when a feature is complete, preferably squish beforehand.<br>
     OR when you feel unsafe not having your commits backed up.<br>
     OR when you wish for someone else to take a look at your code with relevant context and information.<br>
@@ -232,10 +232,67 @@ To best use this Editor:<br>
 2. **Review:**<br>
     A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area **Merge** it. If approved, not merged it will get merged by another Core Team member or Admin.<br>
     We aim to review Pull Requets on Thursdays.<br>
+    <br>
     **Alternativly:**<br>
-    Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page.<br>
+    Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page. This basically takes you back to the start of the **Work Loop**.<br>
+<br><br>
+
+## Reviewing Other PRs & Collaboration
+
+### Opening & Reviewing a Pull Request
+
+PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
+<br><br>
+To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br>
+**HOWTO:** Select the branches menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
 <br>
+Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Neutral**, or **Approving** Review.<br>
+**HOWTO:** To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.
+
+### Opening Someone's NON-PR Branch
+
+You can pull Branches from someone else's Fork, unfortunately to do so you have to perform some Command Line Activity.
+
+1. Get the link to their Repository.<br>
+    This will typically be: `https://github.com/` + `<Their Github Name>` + `/Beyond-All-Reason`
+
+2. Open The Command Line<br>
+    Press the Top Menu Bar of Github Desktop, Repository, Open in Command Prompt.
+
+3. Select a synonym or name.<br>
+    For how you will want to refer to their reposatory, this can be a nickname, their name, whatever.<br>
+    Simply replace the <nickname> parts of the commands with it
+
+4. Enter the following Commands<br>
+    This will track, sync, and add their branches to your Github Desktop's branches menu<br>
+
+```
+git remote add <nickname> <reposityory_link>
+```
+
+```
+git fetch <nickname>
+```
+
+You will now see their branches as options to swap to.<br>
+
+5. To untrack them later:
+
+```
+git remote remove <nickname>
+```
+
 <br>
+
+**EXAMPLE git remote add**:
+
+```
+git remote add robert https://github.com/robertthepie/Beyond-All-Reason
+git fetch robert
+git remote remove robert
+```
+
+<br><br>
 
 ***
 
@@ -270,7 +327,7 @@ A pending pr will one day (hopefully) get reviewed, and feedback provided, or if
 
 ### Branches
 
-Your reposatory has something called Branches, you should make a branch for every individual idea, addition, or fix.<br>
+Your repository has something called Branches, you should make a branch for every individual idea, addition, or fix.<br>
 You don't want to be working on your master branch, sometimes called main. This is as instead each branch will be something you might delete if it is no longer need after it is merged into the game.<br>
 <br>
 To create a Branch, press the **`Current Branch`** button,<br>
