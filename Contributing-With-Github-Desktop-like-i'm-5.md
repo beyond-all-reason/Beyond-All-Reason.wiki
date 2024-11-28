@@ -6,7 +6,7 @@ It is split into two parts, **the inital setup that you should only ever need to
 
 ## TABLE OF CONTENTS
 ### [1. Setting Up w/ Github Desktop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop>)
-### [2. Useful Tools](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)
+### [2. Useful Tools, Links, & Commands](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)
 ### [3. Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
 
 <br><br><br>
@@ -19,8 +19,9 @@ You will need a **github** account, make sure you are signed in, and if you don'
 
 ## 1. Creating a Fork
 
-You will now create your own online copy of the game, to do so, press this link:<br>
-https://github.com/beyond-all-reason/Beyond-All-Reason/fork
+You will now create your own online copy of the game, to do so, press the following link,<br>
+And tick "**Copy the** `master` **branch only**".<br>
+Create Fork: https://github.com/beyond-all-reason/Beyond-All-Reason/fork
 <br><br>
 This copy you are allowed to edit, and it is from it that you will make requests to add back to the core game reposatory (copy of game files).<br>
 It is reffered to as a FORK, it is a copy that is aware of the orginal files that it is copied from, and as such:
@@ -53,17 +54,71 @@ Then go to the `data` folder <sub>(the launcher's landing point)</sub>, and then
 
 In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not to be missread as `ssd`.<br>
 
-In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
-In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
+### Downloading Your Fork:
+
+- **[New Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#new-github-dekstop-user)**
+- **[Returning Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#returning-github-dekstop-user)**
+- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+
+***
+
+### New Github Desktop User
+
+If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
+- Select your fork of the reposatory: "`your_name/Beyond-All-Reason`", and press `Clone ---`.<br>
+- Set the Path to your **`BAR.sdd`** folder, ** But make sure to remove any trailing '`\Beyond-All-Reason`'**.
+
+<img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" height="380">
+<img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380">
+
+<br><br>
+Your download should look something like this, Good Job!<br>
+
+![image](https://github.com/user-attachments/assets/289f66af-b31b-4dde-830d-bde5d192d879)
+
+<br>
+
+- **Afterwards Select:** "To Contribute to the parent project".<br>
+
+**Next Step**
+
+- **[Next Step: In Game Dev Mode](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#4-in-game-dev-mode)**
+- **[I Accidentally Didn't Remove The Extra Beyond All Reason Folder](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+
+<br><br><br>
+
+***
+
+### Returning Github Desktop User
+
+- In Github Desktop Press the **`Current reposatory`** Button, then **`Add`**, and **`clone`**.<br>
+- In the Clone menu: select your Fork of the Beyond All Reason Reposatory, and set your path to your **`BAR.sdd`** folder.<br>
 - **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path.
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" height="380">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" height="380"><br>
 <br>
+- **Afterwards Select:** "To Contribute to the parent project".<br>
+
+**Next Step**
+
+- **[Next Step: In Game Dev Mode](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#4-in-game-dev-mode)**
+- **[I Accidentally Didn't Remove The Extra Beyond All Reason Folder](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+
+<br><br><br>
+
+***
+
+### Accidental Extra Beyond All Reason Folder
+
 If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`,<br>
 then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
 Lastly, when Github Desktop complaints point it to the only `BAR.sdd` folder.<br>
 <br>
 You will need to set your singleplayer to Dev mode in the developer settings in game. (next step)
+
+<br><br><br>
+
+***
 
 ## 4. In Game Dev Mode
 
@@ -72,10 +127,14 @@ You will now see a new tab in the Settings panel, Open this `Developer` Settings
 Near the bottom set `Singleplayer` to `Beyond All Reason Dev`.<br>
 <br>
 If you go into singleplayer now, it will show the version as **`BAR $VERSION`** instead of the normal number of commits dash commit hash.<br>
-If the **update** is shown as missing, it means your file structure is wrong somewhere.<br>
+If the **update** is shown as missing, it means your file structure is wrong somewhere, you most like have the file path wrong. See the following link header for common mistakes, or ask in our Discord for extra Help<br>
+- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
 <br>
 Launch the game, press enter, and type `/widgetselector` to add a widget selector to your **`F11`** key. Search for `Auto Cheat` and enable it.<br>
 Now enjoy your local dev enviroment.<br>
+<br>
+See Next: [Useful Tools, Links, & Commands](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)<br>
+See Next: [Basic Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
 
 <br><br><br>
 
@@ -102,6 +161,23 @@ To best use this Editor:<br>
 # Contribution Loop
 
 ## Basic loop
+
+### Start
+
+When you want to make a change, addition, or a fix:<br>
+Make a New Branch:<br>
+<img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="740">
+
+### Loop
+
+1. **Commits:**<br>
+    Commit Message and Commit Button is at the bottom of the left Changes Panel in Github Desktop.<br>
+    Make your changes: at every milestone where the code works, or checkpoint state that you may wish to go back to, make a new Commit, with a message of what was done to the files. E.G. "Removed redundent checks" or "Add Legion Air Lab Model"<br>
+
+2. **Push:**<br>
+    
+
+### Ending
 
 **Branches.**<sub>One per fix/idea/addition</sub><br>
 Each fix, idea, or addition should be on a New, appropriately named, Seperate Branch.<br>
