@@ -200,15 +200,17 @@ To best use this Editor:<br>
     **HOWTO:** To make a new Branch, press the branches button in the top bar, and press New Branch.<br>
 <img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="680">
 
-### Loop
+### Work Loop
 
 1. **Commits:**<br>
     Make your changes: at every milestone where the code works, or checkpoint state that you may wish to go back to, make a new Commit, with a message of what was done to the files. E.G. "Removed redundent checks" or "Add Legion Air Lab Model"<br>
     **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Changes Panel in Github Desktop.<br>
 
 2. **Push:**<br>
-    How often you push is up to you, but if you push before the thing is ready it will make squishing a bit akward (socially, not practically), as you will have to force push which alters published history.<br>
-    You should aim to Push when a feature is complete, preferably squish beforehand.<br>Or when you feel unsafe not having your commits backed up.<br>
+    How often you push is up to you, but if you push before the thing is ready it will make squishing a bit akward (socially, not practically), as you will have to force push which alters published history, tho it is nothing to fear.<br>
+    You should aim to Push when a feature is complete, preferably squish beforehand.<br>
+    OR when you feel unsafe not having your commits backed up.<br>
+    OR when you wish for someone else to take a look at your code with relevant context and information.<br>
     **HOWTO:** The Push button is contextual, it will apear when you have commits to the right of the Branches Button.
 
 3. **Squish:**<br>
@@ -221,7 +223,7 @@ To best use this Editor:<br>
 1. **Pull Request:**<br>
     You will want to make a Pull Request Once your feature is complete and you want to add it to the core game, or if you want others to feedback on it you will make a Draft Pull Request (made same as normal PR, but at the create pull request button has a dropdown list)<br>
     **HOWTO:** To make a Pull Request (PR) you can either go to the website of your fork, Github will suggest that you make a PR in a largeyellow box, or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Branches Menu, and the last option says: Create Pull Request (opens website).<br>
-<br>
+
 2. **Review:**<br>
     A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area **Merge** it. If approved, not merged it will get merged by another Core Team member or Admin.<br>
     We aim to review Pull Requets on Thursdays.<br>
