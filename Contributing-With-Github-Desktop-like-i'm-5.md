@@ -132,14 +132,19 @@ If you aren't seeing the developer tab in the main menu settings, and/or your si
 ## 4. In Game Dev Mode
 
 Launch the game as normal, leave the launcher config as normal, set to `Alpha`.<br>
-You will now see a new tab in the Settings panel, Open this `Developer` Settings Tab.<br>
-Near the bottom set `Singleplayer` to `Beyond All Reason Dev`.<br>
 <br>
-If you go into singleplayer now, it will show the version as **`BAR $VERSION`** instead of the normal number of commits dash commit hash.<br>
-If the **update** is shown as missing, it means your file structure is wrong somewhere, you most like have the file path wrong. See the following link header for common mistakes, or ask in our Discord for extra Help<br>
+You will now see a new tab in the Settings panel of the main menu, Open this `Developer` Settings Tab.<br>
+Then near the bottom you will find a `Singleplayer` optinon, set it to `Beyond All Reason Dev`.<br>
+<br>
+Now if you go into skirmish singleplayer now, (it may take a minute or two after pressing the button) it will show the version as **`BAR $VERSION`** instead of the normal: BAR-(number of commits)-(commit hash).<br>
+<br>
+If the **update** is shown as missing instead of Ready, it most likely means that your file structure is wrong somewhere, or that you have two game folders, and the game isn't using the one you thought.<br>
+See the following link header for common mistakes, or ask in our Discord for extra Help<br>
+
 - **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
-<br>
-Launch the game, press enter, and type `/widgetselector` to add a widget selector to your **`F11`** key. Search for `Auto Cheat` and enable it.<br>
+
+Launch the game, press enter, and type `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
+Next in this widget selector Search for `Auto Cheat` and enable it.<br>
 Now enjoy your local dev enviroment.<br>
 <br>
 See Next: [Useful Tools, Links, & Commands](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links) <br>
@@ -162,7 +167,7 @@ Next Search for `Auto Cheat` and enable it. This will automatically run the `/au
 
 ### Useful commands:
 
-**Press Enter, and write any of the following.** it mostly doesn't matter if you the normal ui crashed or not.
+**Press Enter, and write any of the following.** it mostly doesn't matter if the normal ui crashed or not.
 <br>`/cheat` : enables cheats.
 <br>`/nocost` : disables build costs, both time and resource, breaks some minor things.
 <br>`/give resourcecheat` : gives a resource generator and storage so that units still take time to build.
