@@ -168,7 +168,7 @@ Next Search for `Auto Cheat` and enable it. This will automatically run the `/au
 <br>`/give resourcecheat` : gives a resource generator and storage so that units still take time to build.
 <br>`/give internal_unit_name` : spawns in a unit at mouse cursor
 <br>`/give [amount] unit [team]` : above + amount, teams start at 0, zero being most likely you, in a 1v1 team 2 is gaia
-<br> find internal unit names here: [English Unit Names File](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/master/language/en/units.json) or here for non-english [Languages](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/language) / units
+<br> You can find internal unit names here: [[English Unit Names File]](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/master/language/en/units.json) or here for non-english [[Languages]](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/language) / units.json
 <br>`/luarules reload` : force restart game rules in case they broke
 <br>`/luaui reload` : restart the ui
 <br>
@@ -195,20 +195,44 @@ To best use this Editor:<br>
 
 ### Start
 
-When you want to make a change, addition, or a fix:<br>
-Make a New Branch:<br>
-<img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="740">
+1. **Branch:**<br>
+    You make a new branch for every change, addition, or a fix, that you want to implement<br>
+    **HOWTO:** To make a new Branch, press the branches button in the top bar, and press New Branch.<br>
+<img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="680">
 
 ### Loop
 
 1. **Commits:**<br>
-    Commit Message and Commit Button is at the bottom of the left Changes Panel in Github Desktop.<br>
     Make your changes: at every milestone where the code works, or checkpoint state that you may wish to go back to, make a new Commit, with a message of what was done to the files. E.G. "Removed redundent checks" or "Add Legion Air Lab Model"<br>
+    **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Changes Panel in Github Desktop.<br>
 
 2. **Push:**<br>
-    
+    How often you push is up to you, but if you push before the thing is ready it will make squishing a bit akward (socially, not practically), as you will have to force push which alters published history.<br>
+    You should aim to Push when a feature is complete, preferably squish beforehand.<br>Or when you feel unsafe not having your commits backed up.<br>
+    **HOWTO:** The Push button is contextual, it will apear when you have commits to the right of the Branches Button.
+
+3. **Squish:**<br>
+    You should squish when a Feature or goal is complete, from many commits into One of Few. Typically only if your commit history has been messy, or if you wish to amend a commit (there is a dedicated ammend button for the last not pushed commit, right click the commit in history)<br>
+    **HOWTO:** You can Squish By selecting several commits in the Left Panel Set to History, and right clicking.<br>
+    Select multiple commits VIA: Shift + Click: Selects all between A and B, Ctrl + Click: Adds or removes the clicked to selection.
 
 ### Ending
+
+1. **Pull Request:**<br>
+    You will want to make a Pull Request Once your feature is complete and you want to add it to the core game, or if you want others to feedback on it you will make a Draft Pull Request (made same as normal PR, but at the create pull request button has a dropdown list)<br>
+    **HOWTO:** To make a Pull Request (PR) you can either go to the website of your fork, Github will suggest that you make a PR in a largeyellow box, or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Branches Menu, and the last option says: Create Pull Request (opens website).<br>
+<br>
+2. **Review:**<br>
+    A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area **Merge** it. If approved, not merged it will get merged by another Core Team member or Admin.<br>
+    We aim to review Pull Requets on Thursdays.<br>
+    **Alternativly:**<br>
+    Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page.<br>
+<br>
+<br>
+
+***
+
+todo: what was i doing here?
 
 **Branches.**<sub>One per fix/idea/addition</sub><br>
 Each fix, idea, or addition should be on a New, appropriately named, Seperate Branch.<br>
