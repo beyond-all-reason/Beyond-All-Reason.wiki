@@ -76,7 +76,7 @@ If you are a new user you will have a List of Your Repostatories on the Left Hal
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390">
 
 <br><br>
-Your download should look something like this, Good Job!<br>
+Your download should look something like this, Good Job! (this may take a few mintes)<br>
 
 ![image](https://github.com/user-attachments/assets/289f66af-b31b-4dde-830d-bde5d192d879)
 
@@ -153,6 +153,8 @@ See Next: [Basic Contribution Loop](https://github.com/beyond-all-reason/Beyond-
 
 ## Useful Commands And Widgets
 
+## Widgetselector & Autocheat
+
 If you haven't previously enabled the widget selector and auto cheat, you can do so as such:<br>
 In a game match, press enter and write: `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next Search for `Auto Cheat` and enable it. This will automatically run the `/autocheat` command in your singleplayer dev<br>
@@ -166,6 +168,7 @@ Next Search for `Auto Cheat` and enable it. This will automatically run the `/au
 <br>`/give resourcecheat` : gives a resource generator and storage so that units still take time to build.
 <br>`/give internal_unit_name` : spawns in a unit at mouse cursor
 <br>`/give [amount] unit [team]` : above + amount, teams start at 0, zero being most likely you, in a 1v1 team 2 is gaia
+<br> find internal unit names here: [English Unit Names File](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/master/language/en/units.json) or here for non-english [Languages](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/language) / units
 <br>`/luarules reload` : force restart game rules in case they broke
 <br>`/luaui reload` : restart the ui
 <br>
