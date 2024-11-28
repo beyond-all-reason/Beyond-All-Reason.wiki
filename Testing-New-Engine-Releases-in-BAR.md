@@ -10,7 +10,7 @@ Use this is you just want to run with precompiled versions provided by the devel
 
 In case you compiled your own version, you can use this procedure to run dev bar+chobby+engine directly without a launcher (can be used with downloaded versions as well, but for that probably better to use the launchers).
 
-You can run using `<enginebinary> -isolation -write-dir <yourdatadir> -fullscreen -menu 'BYAR Chobby $VERSION'` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your <datadir>/games/ folder.
+You can run using `<enginebinary> -isolation -write-dir <yourdatadir> -fullscreen -menu 'BYAR Chobby $VERSION'` providing you have both BAR.sdd and BYAR-Chobby.sdd inside your `<datadir>/games/` folder.
 
 You will need [BAR](https://github.com/beyond-all-reason/Beyond-All-Reason) and [BYAR-Chobby](https://github.com/beyond-all-reason/BYAR-Chobby) enabled for devmode, check their github pages for more info if you have any doubts. It's very well explained there.
 
