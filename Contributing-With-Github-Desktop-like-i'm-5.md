@@ -106,7 +106,7 @@ Lastly, when Github Desktop complaints point it to the only `BAR.sdd` folder.<br
 To verify Your File Path, you should be able to find the following structure:<br>
 `C:\ [..] \Beyond-All-Reason\data\games\BAR.sdd\.github`<br>
 <br>
-If you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing. Then verify that the folder you think your BAR is in is the one that BAR has been updating to and using. To do so open the folder via the launcher.
+If, despite verifying the above path, you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing, then verify that the folder you think your BAR is in, is the one that BAR has been updating to and using. To do so open the folder via the launcher.
 
 </details>
 
@@ -119,12 +119,9 @@ Launch the game as normal, leave the launcher config as normal, set to `Alpha`.<
 You will now see a new tab in the Settings panel of the main menu, Open this `Developer` Settings Tab.<br>
 Then near the bottom you will find a `Singleplayer` optinon, set it to `Beyond All Reason Dev`.<br>
 <br>
-Now if you go into skirmish singleplayer now, (it may take a minute or two after pressing the button) it will show the version as **`BAR $VERSION`** instead of the normal: BAR-(number of commits)-(commit hash).<br>
+Now if you go into skirmish singleplayer, (it may take a minute or two after pressing the button) it will show the version as **`BAR $VERSION`** instead of the normal: BAR-(number of commits)-(commit hash).<br>
 <br>
-If the **update** is shown as missing instead of Ready, it most likely means that your file structure is wrong somewhere, or that you have two game folders, and the game isn't using the one you thought.<br>
-See the following link header for common mistakes, or ask in our Discord for extra Help<br>
-
-- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#-expand-verifying-file-path-)**
+If the **update** is shown as missing instead of Ready: **[Veryfing File Path Section](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#-expand-verifying-file-path-)**
 
 Launch the game, press enter, and type `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next in this widget selector Search for `Auto Cheat` and enable it.<br>
@@ -141,7 +138,7 @@ See Next: [Basic Contribution Loop](https://github.com/beyond-all-reason/Beyond-
 
 ## Useful Commands And Widgets
 
-## Widgetselector & Autocheat
+### Widgetselector & Autocheat
 
 If you haven't previously enabled the widget selector and auto cheat, you can do so as such:<br>
 In a game match, press enter and write: `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
@@ -250,9 +247,8 @@ IDEA --> WORKFLOW
     **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Hand Changes Panel in Github Desktop.<br>
 
 2. **Push:**<br>
-    - How often you push is up to you.<br>
-    - You should aim to Push when a feature is complete, preferably squish beforehand.<br>
-    - OR when you feel unsafe not having your commits backed up.<br>
+    - How often you push is up to you. But you should aim to Push when a feature is complete.<br>
+    - OR when you feel unsafe not having your work and progress backed up online.<br>
     - <details> <summary> [OPTIONAL] If your Commmit History is Messy </summary> If your Commit History is Dirty, You may squash unpushed commits via selecting two or more in the history tab, and right clicking. (This can also be done after a push, but is not recommended) </details>
 
     **HOWTO:** The Push button is contextual, it will apear to the right of the Branches Button, when you have unpushed Commits.<br>
@@ -265,11 +261,12 @@ IDEA --> WORKFLOW
     **HOWTO:** To make a Pull Request (PR) you can either go to the website of your fork, Github will suggest that you make a PR in a largeyellow box, or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Branches Menu, and the last option says: Create Pull Request (opens website).<br>
 
 2. **Review:**<br>
-    - A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area **Merge** it. If approved, not merged it will get merged by another Core Team member or Admin.<br>
+    - A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area, they'll **Merge** it. If approved, but not merged it will get merged by another Core Team member or Admin.<br>
     - We aim to review Pull Requets on Thursdays.
 
     **Alternativly:**<br>
-    - Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page within the context of the code. If this happens You should itterate on the feedback, commit, and push, tho at this stage squishing **PUSHED** is not recommended as to let the reviewers compare the changes.<br>
+    - Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page within the context of the code. If this happens You should go back to itterate on the feedback, commit, and push.<br>
+    - You shouldn't need to reopen the PR, only mark requested changes as resolved as you address them, and request a re-review once fully addressed.
 <br><br>
 
 ## Reviewing Other PRs & Collaboration
