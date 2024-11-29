@@ -58,15 +58,9 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 
 ### Downloading Your Fork:
 
-- **[New Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#new-github-desktop-user)**
-- **[Returning Github Desktop Users](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#returning-github-desktop-user)**
-- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+<details>
 
-<br><br><br>
-
-***
-
-### New Github Desktop User
+<summary> <h4> [EXPAND] New Github Desktop Users </h4> </summary>
 
 If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
 - Select your fork of the repository: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
@@ -84,16 +78,11 @@ Your download should look something like this, Good Job! (this may take a few mi
 
 - **Afterwards Select:** "To Contribute to the parent project".<br>
 
-**Next Step**
+</details>
 
-- **[Next Step: In Game Dev Mode](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#4-in-game-dev-mode)**
-- **[I Accidentally Didn't Remove The Extra Beyond All Reason Folder](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+<details>
 
-<br><br><br>
-
-***
-
-### Returning Github Desktop User
+<summary> <h4> [EXPAND] Returning Github Desktop User </h4> </summary>
 
 - In Github Desktop Press the **`Current repository`** Button, then **`Add`**, and **`clone`**.<br>
 - In the Clone menu: select your Fork of the Beyond All Reason Repository, and set your path to your **`BAR.sdd`** folder.<br>
@@ -104,16 +93,11 @@ Your download should look something like this, Good Job! (this may take a few mi
 
 - **Afterwards Select:** "To Contribute to the parent project".<br>
 
-**Next Step**
+</details>
 
-- **[Next Step: In Game Dev Mode](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#4-in-game-dev-mode)**
-- **[I Accidentally Didn't Remove The Extra Beyond All Reason Folder](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+<details>
 
-<br><br><br>
-
-***
-
-### Accidental Extra Beyond All Reason Folder
+<summary> <h4> [EXPAND] Verifying File Path </h4> </summary>
 
 If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`,<br>
 then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
@@ -124,10 +108,9 @@ To verify Your File Path, you should be able to find the following structure:<br
 <br>
 If you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing. Then verify that the folder you think your BAR is in is the one that BAR has been updating to and using. To do so open the folder via the launcher.
 
+</details>
 
-<br><br><br>
-
-***
+<br>
 
 ## 4. In Game Dev Mode
 
