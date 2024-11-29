@@ -181,12 +181,32 @@ To best use this Editor:<br>
 
 ## Basic loop
 
+<details>
 
+<summary> <h4> [EXPAND] Basic Flow Graphs </h4> </summary>
 
 ```mermaid
-graph LR;
-    A["`Idea / Fix
-New Branch`"]
+flowchart TD
+
+subgraph IDEA[" "]
+direction LR
+  NEWIDEA["New Idea"] --> UIDAE["Make Suggestion
+In Discord Thread"]
+  UIDAE --> NO["Denied"]
+  NO --> SAD["It Happens"]
+  ISSUE["Spot Issue"] --> FIX["I Want To Fix It"]
+  ISSUE --> NOFIX["I don't know how to fix it"]
+  NOFIX --> TICKET["Make / Revive
+Github Issues Ticket"]
+  UIDAE --> YES["Approved"]
+  YES --> MAKE["New Brach"]
+  FIX --> YES
+  
+end
+
+subgraph WORKFLOW["New Branch Workflow"]
+direction LR
+    A["New Branch"]
     B["Do Work"]
     C["Commit"]
     D["Push"]
@@ -207,7 +227,13 @@ History"]
     F-->G
     G-->B
     F-->H
+end
+
+IDEA --> WORKFLOW
 ```
+
+
+</details>
 
 ### Start
 
