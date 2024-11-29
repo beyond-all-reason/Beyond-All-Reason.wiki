@@ -124,7 +124,7 @@ Now if you go into skirmish singleplayer now, (it may take a minute or two after
 If the **update** is shown as missing instead of Ready, it most likely means that your file structure is wrong somewhere, or that you have two game folders, and the game isn't using the one you thought.<br>
 See the following link header for common mistakes, or ask in our Discord for extra Help<br>
 
-- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#accidental-extra-beyond-all-reason-folder)**
+- **[Veryfing File Path](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#-expand-verifying-file-path-)**
 
 Launch the game, press enter, and type `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next in this widget selector Search for `Auto Cheat` and enable it.<br>
@@ -180,6 +180,34 @@ To best use this Editor:<br>
 # Contribution Loop
 
 ## Basic loop
+
+
+
+```mermaid
+graph LR;
+    A["`Idea / Fix
+New Branch`"]
+    B["Do Work"]
+    C["Commit"]
+    D["Push"]
+    E["Squish
+To Clean Up
+History"]
+    F["Open Pull Request
+(If Haven't Made One)"]
+    G["Get Feedback"]
+    H["🎉Merged🎉"]
+    A-->B
+    B-->C
+    C-->D
+    C-->B
+    D-->B
+    D-->E
+    E-->F
+    F-->G
+    G-->B
+    F-->H
+```
 
 ### Start
 
