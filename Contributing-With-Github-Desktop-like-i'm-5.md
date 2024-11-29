@@ -210,11 +210,8 @@ direction LR
     B["Do Work"]
     C["Commit"]
     D["Push"]
-    E["Squish
-To Clean Up
-History"]
-    F["Open Pull Request
-(If Haven't Made One)"]
+    F["Open A Pull Request
+(If you haven't made one"]
     G["Get Feedback"]
     H["🎉Merged🎉"]
     A-->B
@@ -222,8 +219,7 @@ History"]
     C-->D
     C-->B
     D-->B
-    D-->E
-    E-->F
+    D-->F
     F-->G
     G-->B
     F-->H
@@ -247,26 +243,19 @@ IDEA --> WORKFLOW
 ### Work Loop
 
 1. **Commits:**<br>
-    - Make your changes: at every milestone where the code works, or checkpoint state that you may wish to go back to.<br>
+    - Commit your changes at every milestone where the code works, or checkpoint state that you may wish to go back to.<br>
     - A Commit message should be of what was done to the files, or what it achives. E.G. "Removed redundent checks" or "Enables Legion by Default"<br>
-    - Before Commiting, check the preview list to make sure that all the relevant files are ticked, you can even unselect specific lines, to for example exlcude code you've been using from the commit, without having to delete it locally.
+    - Before Commiting: check the preview list to make sure that all the relevant files are ticked.
 
     **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Hand Changes Panel in Github Desktop.<br>
 
 2. **Push:**<br>
-    - How often you push is up to you, but if you push before the thing is ready it will make **squishing** (next step) a bit akward (socially, not practically), as you will have to force push which alters published history, tho it is nothing to fear.<br>
+    - How often you push is up to you.<br>
     - You should aim to Push when a feature is complete, preferably squish beforehand.<br>
     - OR when you feel unsafe not having your commits backed up.<br>
-    - OR when you wish for someone else to take a look at your code with relevant context and information.
+    - <details> <summary> [OPTIONAL] If your Commmit History is Messy </summary> If your Commit History is Dirty, You may squash unpushed commits via selecting two or more in the history tab, and right clicking. (This can also be done after a push, but is not recommended) </details>
 
-    **HOWTO:** The Push button is contextual, it will apear when you have commits to the right of the Branches Button.<br>
-    Before you push, is your commit history messy? If yes Clean it up via squishes (next step).<br>
-
-3. **Squish:**<br>
-    - You should squish when a Feature or goal is complete, from many commits into One of Few. Typically only if your commit history has been messy, or if you wish to amend a commit (there is a dedicated ammend button for the last not pushed commit, right click the commit in history)
-
-    **HOWTO:** You can Squish By selecting several commits in the Left Panel Set to History, and right clicking.<br>
-    Select multiple commits VIA: Shift + Click: Selects all between A and B, Ctrl + Click: Adds or removes the clicked to selection.<br>
+    **HOWTO:** The Push button is contextual, it will apear to the right of the Branches Button, when you have unpushed Commits.<br>
 
 ### Ending
 
@@ -342,6 +331,8 @@ git remote remove robert
 
 ***
 
+<details>
+<summary> Ignore, Writing Notes and scrap </summary>
 todo: what was i doing here?
 
 **Branches.**<sub>One per fix/idea/addition</sub><br>
@@ -386,5 +377,7 @@ Then press **`New Branch`**, and give it a name that vagely describes the featur
 
 todo: due time constraints.
 mention to make new branches to work on, commiting, squshing commits, pushing, updating from master and making a pull request.
+
+</details>
 
 
