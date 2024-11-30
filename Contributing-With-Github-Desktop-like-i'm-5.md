@@ -233,7 +233,7 @@ IDEA --> WORKFLOW
 1. **Branch:**<br>
     - You make a new branch for every change, addition, or a fix, that you want to implement
 
-    **HOWTO:** To make a new Branch, press the branches button in the top bar, and press New Branch.<br>
+    **HOWTO:** To make a new Branch, press the current branch button in the top bar, and press New Branch.<br>
 <img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="680">
 <br>
 
@@ -251,14 +251,19 @@ IDEA --> WORKFLOW
     - OR when you feel unsafe not having your work and progress backed up online.<br>
     - <details> <summary> [OPTIONAL] If your Commmit History is Messy </summary> If your Commit History is Dirty, You may squash unpushed commits via selecting two or more in the history tab, and right clicking. (This can also be done after a push, but is not recommended) </details>
 
-    **HOWTO:** The Push button is contextual, it will apear to the right of the Branches Button, when you have unpushed Commits.<br>
+    **HOWTO:** The Push button is contextual, it will apear to the right of the Current Branch Button, when you have unpushed Commits.<br>
 
 ### Ending
 
 1. **Pull Request:**<br>
     - You will want to make a Pull Request Once your feature is complete and you want to add it to the core game, or if you want others to feedback on it you will make a Draft Pull Request (made same as normal PR, but at the create pull request button has a dropdown list)
 
-    **HOWTO:** To make a Pull Request (PR) you can either go to the website of your fork, Github will suggest that you make a PR in a largeyellow box, or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Branches Menu, and the last option says: Create Pull Request (opens website).<br>
+    **HOWTO:** To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
+    Alternatively or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Current Branch Menu, and the last option says: Create Pull Request, this opens up the website.<br>
+
+    **Merge Conflicts:**<br>
+    The Github Website may mention a Merge Conflict, if it is simple enough The Core Team Member or Admin may resolve it themselves before merging.<br>
+    Alternatively, to deal with a merge conflict, go to github desktop, press Fetch Orgin (It might be in the drop down menu to the right of the Current Branch button), then in the Top Menu Bar go to Branch (not current branch), and **`Update from upstream/master`**.
 
 2. **Review:**<br>
     - A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area, they'll **Merge** it. If approved, but not merged it will get merged by another Core Team member or Admin.<br>
@@ -267,6 +272,10 @@ IDEA --> WORKFLOW
     **Alternativly:**<br>
     - Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page within the context of the code. If this happens You should go back to itterate on the feedback, commit, and push.<br>
     - You shouldn't need to reopen the PR, only mark requested changes as resolved as you address them, and request a re-review once fully addressed.
+
+3. **Cleanup:**<br>
+    Once the Pull Request has been merged it is pretty safe to delete the relevant branch.
+
 <br><br>
 
 ## Reviewing Other PRs & Collaboration
@@ -276,7 +285,7 @@ IDEA --> WORKFLOW
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
 To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br>
-**HOWTO:** Select the branches menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
+**HOWTO:** Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
 <br>
 Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Neutral**, or **Approving** Review.<br>
 **HOWTO:** To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.
@@ -296,7 +305,7 @@ You can pull Branches from someone else's Fork, unfortunately to do so you have 
     Simply replace the <nickname> parts of the commands with it
 
 4. Enter the following Commands<br>
-    This will track, sync, and add their branches to your Github Desktop's branches menu<br>
+    This will track, sync, and add their branches to your Github Desktop's Current Branch menu<br>
 
 ```
 git remote add <nickname> <reposityory_link>
@@ -323,58 +332,3 @@ git remote add robert https://github.com/robertthepie/Beyond-All-Reason
 git fetch robert
 git remote remove robert
 ```
-
-<br><br>
-
-***
-
-<details>
-<summary> Ignore, Writing Notes and scrap </summary>
-todo: what was i doing here?
-
-**Branches.**<sub>One per fix/idea/addition</sub><br>
-Each fix, idea, or addition should be on a New, appropriately named, Seperate Branch.<br>
-Branches has a button in the middle of the Top Bar of Github Desktop.
-<br>
-**Commits.**<br>
-To commit is to save your saves as a checkpoint that you can go back to.<br>
-This can be done via the commit button in the bottom left of Github Desktop,<br>commiting any checked files, individual lines can be selected/unselected in the file preview.<br>
-You should make a commit for every small milestone or checkpoint state that you thing you may wish to go back to in the future.
-Or for every set of changes you think you may wish to undo. These commits should typically leave the code functional<br>
-<br>
-**Push.**<br>
-To Push it to put your local work on the online version of your repo.<br>
-The Push Button will be in the Top Bar to the right of the Branches Button.<br>
-You should Push when a feature is complete, or when you wish for someone to view your current progress, or when you are uncomfortable with keeping something only on your local machine, e.g. something that you might work on over several days.<br>
-But you may also push as often as you commit. It is up to you.
-<br>
-**Squshing.**<br>
-Squshing turns several commits into one. This helps you maintain a clean commit history by compressing many small milestones into noteworthy feats, or by helping you hide last minute ammends that you needed to make to commit.
-To squish: switch the right panel to History, and select two or more commits and rightclick.<br>
-Shift + Click: selects all between A and B, CTRL + Click: adds/removes click to selection.
-<br>
-**Pull Request.**<br>
-A pull request is requesting for a set of work to be moved from one brach to another.<br>
-We typically make pull requests from our fork's branches to BAR (orgin's) master branches, to have them be added to the game.<br>
-A pending pr will one day (hopefully) get reviewed, and feedback provided, or if adequate and functional merged and added to the game. After this it will most likely be safe to delete the branch.
-
-
-### Branches
-
-Your repository has something called Branches, you should make a branch for every individual idea, addition, or fix.<br>
-You don't want to be working on your master branch, sometimes called main. This is as instead each branch will be something you might delete if it is no longer need after it is merged into the game.<br>
-<br>
-To create a Branch, press the **`Current Branch`** button,<br>
-it will have the name of the current branch under it so might say "current branch master"<br>
-<br>
-Then press **`New Branch`**, and give it a name that vagely describes the feature, idea, or fix, or don't.
-
-### Commits
-
-
-todo: due time constraints.
-mention to make new branches to work on, commiting, squshing commits, pushing, updating from master and making a pull request.
-
-</details>
-
-
