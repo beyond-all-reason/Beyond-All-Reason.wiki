@@ -1,6 +1,6 @@
 # Introduction
 
-This guide aims to explain the two core parts of contributing to the bar game as simply and in a step by step method as possible.<br>
+This guide aims to explain the two core parts of contributing to the bar game as simply, and in a step by step method, as possible.<br>
 It is split into two parts, **the inital setup that you should only ever need to do once**, and the repeatable contribution loop.<br>
 <sub>*and Useful Tools.</sub>
 
@@ -148,14 +148,18 @@ Next Search for `Auto Cheat` and enable it. This will automatically run the `/au
 ### Useful commands:
 
 **Press Enter, and write any of the following.** it mostly doesn't matter if the normal ui crashed or not.
+<br>**CHEATS:**
 <br>`/cheat` : enables cheats.
 <br>`/nocost` : disables build costs, both time and resource, breaks some minor things.
 <br>`/give resourcecheat` : gives a resource generator and storage so that units still take time to build.
 <br>`/give internal_unit_name` : spawns in a unit at mouse cursor
 <br>`/give [amount] unit [team]` : above + amount, teams start at 0, zero being most likely you, in a 1v1 team 2 is gaia
 <br> You can find internal unit names here: [[English Unit Names File]](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/master/language/en/units.json) or here for non-english [[Languages]](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/language) / units.json
-<br>`/luarules reload` : force restart game rules in case they broke
-<br>`/luaui reload` : restart the ui
+<br>**DEVELOPMENT**
+<br>`/luarules reload` : Force Restart and reload game rules in case they broke.
+<br>`/luaui reload` : Restart the ui. For Individual Widgets: they auto restart/reload when changed, if crashed restart via widgetselector.
+<br>`/reloadcob unit` : Reload the COB (compiled BOS) of a unit, for lus reload luarules
+<br>See Here for more : https://springrts.com/wiki/UI_commands
 <br>
 
 ## [[Visual Studio Code]](https://code.visualstudio.com/download)
