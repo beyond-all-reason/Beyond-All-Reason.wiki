@@ -56,6 +56,8 @@ Then go to the `data` folder <sub>(the launcher's landing point)</sub>, and then
 
 In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not to be missread as `ssd`.<br>
 
+<br>
+
 ### Downloading Your Fork:
 
 <details>
@@ -64,7 +66,11 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 
 If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
 - Select your fork of the repository: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
-- Set the Path to your **`BAR.sdd`** folder, **But make sure to remove any trailing '`\Beyond-All-Reason`'**.
+- Set the Path to your **`BAR.sdd`** folder.
+
+> **[WARNING]**<br>
+> Make sure to remove any trailing '`\Beyond-All-Reason`'.<br>
+> The Path should end on '`\BAR.sdd`'
 
 <img src="https://github.com/user-attachments/assets/b2b55fc7-5abd-4366-93f5-fd7b4e24fdf6" width="490">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390">
@@ -86,7 +92,11 @@ Your download should look something like this, Good Job! (this may take a few mi
 
 - In Github Desktop Press the **`Current repository`** Button, then **`Add`**, and **`clone`**.<br>
 - In the Clone menu: select your Fork of the Beyond All Reason Repository, and set your path to your **`BAR.sdd`** folder.<br>
-- **Make sure to remove any trailing '`\Beyond-All-Reason`'** from the file path.
+
+> **[WARNING]**<br>
+> Make sure to remove any trailing '`\Beyond-All-Reason`'.<br>
+> The Path should end on '`\BAR.sdd`'
+
 <img src="https://github.com/user-attachments/assets/afb8e38d-7133-4aad-9578-75b79e25d3be" width="490">
 <img src="https://github.com/user-attachments/assets/ab37cbfb-2bef-4aa1-942f-a35ef8974b5d" width="390"><br>
 <br>
@@ -97,7 +107,7 @@ Your download should look something like this, Good Job! (this may take a few mi
 
 <details>
 
-<summary> <h4> [EXPAND] Verifying File Path </h4> </summary>
+<summary> <h4> [EXPAND] Verifying File Path / Common Issues </h4> </summary>
 
 If you accidentally didn't remove the trailing `Beyond-All-Reason` folder, rename it to `BAR.sdd`,<br>
 then drag it out into the games folder, as to not accidentally miss any hidden files such as the "`.git`" folder.<br>
@@ -106,7 +116,15 @@ Lastly, when Github Desktop complaints point it to the only `BAR.sdd` folder.<br
 To verify Your File Path, you should be able to find the following structure:<br>
 `C:\ [..] \Beyond-All-Reason\data\games\BAR.sdd\.github`<br>
 <br>
-If, despite verifying the above path, you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing, then verify that the folder you think your BAR is in, is the one that BAR has been updating to and using. To do so open the folder via the launcher.
+If, despite verifying the above path, you aren't seeing the developer tab in the main menu settings, and/or your singleplayer shows Update as Missing, then verify that the folder you think your BAR is in, is the one that BAR has been updating to and using. To do so open the folder via the launcher.<br>
+<br>
+If you aren't seeing your changes in the game:
+
+- If You are working on **WIDGETS**:<br>
+    Make sure you don't have a custom version of the widget in your `game/data/luaui/widgets` folder.
+- If You are working on **UNITS**:<br>
+    - Working On an Existing Unit:<br>Did you create a Backup Copy of the Original Unit File? That Copy may be overwriting your changes if you haven't changed the internal unit name inside.
+    - Working On a NEW UNIT:<br>If you aren't able to spawn your unit in, Check `game/data/infolog.txt` for your unit's internal name, it should be there with an error.<br>If your Game is Crashing, Your Unit Def File is missing an important Parameter, Check `game/data/infolog.txt`, tho it is noted down as a WARNING rather than ERROR and it may not specify why it didn't like the unit.
 
 </details>
 
@@ -125,8 +143,17 @@ If the **update** is shown as missing instead of Ready: **[Veryfing File Path Se
 
 Launch the game, press enter, and type `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next in this widget selector Search for `Auto Cheat` and enable it.<br>
-Now enjoy your local dev enviroment.<br>
+
+<br> <br> <br> <br> <br>
+
+You shouldn't need to Revist Any of the Steps before, and including, this one.<br>
+Your Local Dev Enviorment for the Game Side should now be fully setup.<br>
 <br>
+Enjoy your local dev enviroment, and Thank You For Contributing ❤️.<br>
+\- The BAR Dev Team<br>
+
+<br> <br> <br>
+
 See Next: [Useful Tools, Links, & Commands](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links) <br>
 See Next: [Basic Contribution Loop](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop)
 
@@ -237,32 +264,28 @@ IDEA --> WORKFLOW
 1. **Branch:**<br>
     - You make a new branch for every change, addition, or a fix, that you want to implement
 
-    **HOWTO:** To make a new Branch, press the current branch button in the top bar, and press New Branch.<br>
+    **HOWTO:**<br>To make a new Branch, press the current branch button in the top bar, and press New Branch.<br>
 <img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="680">
 <br>
 
 ### Work Loop
 
-1. **Commits:**<br>
-    - Commit your changes at every milestone where the code works, or checkpoint state that you may wish to go back to.<br>
-    - A Commit message should be of what was done to the files, or what it achives. E.G. "Removed redundent checks" or "Enables Legion by Default"<br>
-    - Before Commiting: check the preview list to make sure that all the relevant files are ticked.
+[//]: # (COMMENT: this is a pain to maintain, putting an actual new line in here breaks the syntax on the github wiki site, so it has to be writen as 1 long line, and markdown no longer works inside of it due to how its a expandable section in a bullet point)
 
-    **HOWTO:** Commit Message and Commit Button is at the bottom of the Left Hand Changes Panel in Github Desktop.<br>
+1. <details> <summary><b>Commits:</b></summary><br>Commits are a like an undo-able save. They are states that you can go back to, and mark progress of your work.<br>Each commit is a set of changes to the previous state of the file.<br><br><b>WHEN TO COMMIT:</b><br>You should Commit your changes at every milestone you make where the code works, or checkpoint state that you may wish to go back to.<br><br><b>COMMIT MESSAGE:</b><br>A Commit message should be a short description of what was done to the files, or what it achives. E.G. "Removed redundent checks" or "Fix accelerate to infinity bug".</details>
 
-2. **Push:**<br>
-    - How often you push is up to you. But you should aim to Push when a feature is complete.<br>
-    - OR when you feel unsafe not having your work and progress backed up online.<br>
-    - <details> <summary> [OPTIONAL] If your Commmit History is Messy </summary> If your Commit History is Dirty, You may squash unpushed commits via selecting two or more in the history tab, and right clicking. (This can also be done after a push, but is not recommended) </details>
+    **HOWTO:**<br>Commit Message and Commit Button is at the bottom of the Left Hand Changes Panel in Github Desktop.<br>Make sure your wanted Changes are selected in the left panel.<br>
 
-    **HOWTO:** The Push button is contextual, it will apear to the right of the Current Branch Button, when you have unpushed Commits.<br>
+2. <details> <summary><b>Push:</b></summary><br>Pushing puts your Local Staged Changes (aka the ones commited) up on your Remote Repository (online).<br>Thus backing them up, letting you access them from other devices, and if your Repository is public let others see and pull said changes.<br><br><b>WHEN TO PUSH:</b><br>How often you push is up to you, But you should aim to Push when a feature is complete.<br>Or when you feel unsafe not having your work and progress backed up online.<br><br><details><summary><b>[OPTIONAL] If your Commmit History is Messy</b></summary>If you switch the Left Panel from Changes to History, you will see the current Branch's Commit History, as well as your Staged, aka Un-Pushed, Commits marked with an Up-Arrow. If your List of Staged Commits looks messy you may Squash them.<br>You can also Squash Pushed Commits, and then Force Push, but this is unfavorable as it changes the Writen History, heavily Inconvening other people that may have viewed, commented on, or pulled your changes.<br><b>HOWTO SQUASH:</b><br>To Squash, Select Two or More Commits in the History Tab, Then Right Click, and `Squash <n> Commits...`</details> <br>Where To Find Push Button:<br><img src="https://github.com/user-attachments/assets/a33daea2-9572-42d1-b2fd-77659d1e4b12"> </details>
+
+    **HOWTO:**<br>The Push button is contextual, it will apear to the right of the Current Branch Button, when you have unpushed Commits.<br>
 
 ### Ending
 
 1. **Pull Request:**<br>
     - You will want to make a Pull Request Once your feature is complete and you want to add it to the core game, or if you want others to feedback on it you will make a Draft Pull Request (made same as normal PR, but at the create pull request button has a dropdown list)
 
-    **HOWTO:** To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
+    **HOWTO:**<br>To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
     Alternatively or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Current Branch Menu, and the last option says: Create Pull Request, this opens up the website.<br>
 
     **Merge Conflicts:**<br>
@@ -278,7 +301,7 @@ IDEA --> WORKFLOW
     - You shouldn't need to reopen the PR, only mark requested changes as resolved as you address them, and request a re-review once fully addressed.
 
 3. **Cleanup:**<br>
-    Once the Pull Request has been merged it is pretty safe to delete the relevant branch.
+    Once the Pull Request has been merged it is pretty safe to delete both the local and online version of the relevant branch.
 
 <br><br>
 
@@ -289,10 +312,10 @@ IDEA --> WORKFLOW
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
 To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br>
-**HOWTO:** Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
+**HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
 <br>
 Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Neutral**, or **Approving** Review.<br>
-**HOWTO:** To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.
+**HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.
 
 ### Opening Someone's NON-PR Branch
 
