@@ -146,10 +146,10 @@ Next in this widget selector Search for `Auto Cheat` and enable it.<br>
 
 <br> <br> <br> <br> <br>
 
-You shouldn't need to Revist Any of the Steps before, and including, this one.<br>
+You shouldn't need to Revist Any of the Prior Steps, instead updating your Fork as needed.<br>
 Your Local Dev Enviorment for the Game Side should now be fully setup.<br>
 <br>
-Enjoy your local dev enviroment, and Thank You For Contributing ❤️.<br>
+Thank You For Contributing. ❤️<br>
 \- The BAR Dev Team<br>
 
 <br> <br> <br>
@@ -205,7 +205,7 @@ To best use this Editor:<br>
 
 Additional Resources / Information can be found here:
 - https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links
-- Out Discord Server:<br>https://discord.gg/beyond-all-reason
+- Our Discord Server:<br>https://discord.gg/beyond-all-reason
 
 <br><br><br>
 
@@ -245,7 +245,7 @@ direction LR
     C["Commit"]
     D["Push"]
     F["Open A Pull Request
-(If you haven't made one"]
+(If you haven't made one)"]
     G["Get Feedback"]
     H["🎉Merged🎉"]
     A-->B
@@ -293,7 +293,7 @@ IDEA --> WORKFLOW
 
 ### Ending
 
-1. <details> <summary><b>Pull Request:</b></summary>A Pull Request is you requesting to add the changes you have made on your Branch to Another Branch, in our case you will most likely want to Request to pull From your Work Branch to `Beyond-All-Reason/Master` Branch to contribute back to the game.<br><br><b>WHEN TO PR:<b/>You will want to make a Pull Reqest when your feature is complete.<br>Alternatively, you will make a Pull Request or a Draft Pull Request when you need external input on the changes, as to make it easier on others to see and test.<br><br>Draft Pull Requests are made like a normal PR, the Create Pull Request after the form has a Drop Down on the right side.</details>
+1. <details> <summary><b>Pull Request:</b></summary>A Pull Request is you requesting to add the changes you have made on your Branch to Another Branch, in our case you will most likely want to Request to pull From your Work Branch to `Beyond-All-Reason/Master` Branch to contribute back to the game.<br><br><b>WHEN TO PR:</b><br>You will want to make a Pull Reqest when your feature is complete.<br>Alternatively, you will make a Pull Request or a Draft Pull Request when you need external input on the changes, as to make it easier on others to see and test.<br><br>Draft Pull Requests are made like a normal PR, the Create Pull Request after the form has a Drop Down on the right side.</details>
 
     **HOWTO:**<br>To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
     Alternatively or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Current Branch Menu, and the last option says: Create Pull Request, this opens up the website.<br>
