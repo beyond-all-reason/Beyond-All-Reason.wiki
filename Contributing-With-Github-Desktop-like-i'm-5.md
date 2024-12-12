@@ -259,38 +259,42 @@ IDEA --> WORKFLOW
 
 </details>
 
+[//]: # (COMMENT: this is a pain to maintain, putting an actual new line in here breaks the syntax on the github wiki site, so it has to be writen as 1 long line, and markdown no longer works inside of it due to how its a expandable section in a bullet point)
+
 ### Start
 
-1. **Branch:**<br>
-    - You make a new branch for every change, addition, or a fix, that you want to implement
+1. <details> <summary><b>Branch:</b></summary>Branches are basically seprate workspaces for the project.<br><br><b>WHEN TO MAKE A BRANCH</b><br>You will want to make a Branch for every Change, Addition, or a Fix, that you want to Implement.<br>Thus keeping your work spertate and progress and issues isolated to each branch.</details>
 
     **HOWTO:**<br>To make a new Branch, press the current branch button in the top bar, and press New Branch.<br>
 <img src="https://github.com/user-attachments/assets/7002bc35-541f-452e-9d7c-011902cdbe9e" width="680">
 <br>
 
+<br>
+
 ### Work Loop
 
-[//]: # (COMMENT: this is a pain to maintain, putting an actual new line in here breaks the syntax on the github wiki site, so it has to be writen as 1 long line, and markdown no longer works inside of it due to how its a expandable section in a bullet point)
-
-1. <details> <summary><b>Commits:</b></summary><br>Commits are a like an undo-able save. They are states that you can go back to, and mark progress of your work.<br>Each commit is a set of changes to the previous state of the file.<br><br><b>WHEN TO COMMIT:</b><br>You should Commit your changes at every milestone you make where the code works, or checkpoint state that you may wish to go back to.<br><br><b>COMMIT MESSAGE:</b><br>A Commit message should be a short description of what was done to the files, or what it achives. E.G. "Removed redundent checks" or "Fix accelerate to infinity bug".</details>
+1. <details> <summary><b>Commit:</b></summary>Commits are a like an undo-able save. They are states that you can go back to, and mark progress of your work.<br>Each commit is a set of changes to the previous state of the file.<br><br><b>WHEN TO COMMIT:</b><br>You should Commit your changes at every milestone you make where the code works, or checkpoint state that you may wish to go back to.<br><br><b>COMMIT MESSAGE:</b><br>A Commit message should be a short description of what was done to the files, or what it achives. E.G. "Removed redundent checks" or "Fix accelerate to infinity bug".</details>
 
     **HOWTO:**<br>Commit Message and Commit Button is at the bottom of the Left Hand Changes Panel in Github Desktop.<br>Make sure your wanted Changes are selected in the left panel.<br>
 
-2. <details> <summary><b>Push:</b></summary><br>Pushing puts your Local Staged Changes (aka the ones commited) up on your Remote Repository (online).<br>Thus backing them up, letting you access them from other devices, and if your Repository is public let others see and pull said changes.<br><br><b>WHEN TO PUSH:</b><br>How often you push is up to you, But you should aim to Push when a feature is complete.<br>Or when you feel unsafe not having your work and progress backed up online.<br><br><details><summary><b>[OPTIONAL] If your Commmit History is Messy</b></summary>If you switch the Left Panel from Changes to History, you will see the current Branch's Commit History, as well as your Staged, aka Un-Pushed, Commits marked with an Up-Arrow. If your List of Staged Commits looks messy you may Squash them.<br>You can also Squash Pushed Commits, and then Force Push, but this is unfavorable as it changes the Writen History, heavily Inconvening other people that may have viewed, commented on, or pulled your changes.<br><b>HOWTO SQUASH:</b><br>To Squash, Select Two or More Commits in the History Tab, Then Right Click, and `Squash <n> Commits...`</details> <br>Where To Find Push Button:<br><img src="https://github.com/user-attachments/assets/a33daea2-9572-42d1-b2fd-77659d1e4b12"> </details>
+<br>
+
+2. <details> <summary><b>Push:</b></summary>Pushing puts your Local Staged Changes (aka the ones commited) up on your Remote Repository (online).<br>Thus backing them up, letting you access them from other devices, and if your Repository is public let others see and pull said changes.<br><br><b>WHEN TO PUSH:</b><br>How often you push is up to you, But you should aim to Push when a feature is complete.<br>Or when you feel unsafe not having your work and progress backed up online.<br><br><details><summary><b>[OPTIONAL] If your Commmit History is Messy</b></summary>If you switch the Left Panel from Changes to History, you will see the current Branch's Commit History, as well as your Staged, aka Un-Pushed, Commits marked with an Up-Arrow. If your List of Staged Commits looks messy you may Squash them.<br>You can also Squash Pushed Commits, and then Force Push, but this is unfavorable as it changes the Writen History, heavily Inconvening other people that may have viewed, commented on, or pulled your changes.<br><b>HOWTO SQUASH:</b><br>To Squash, Select Two or More Commits in the History Tab, Then Right Click, and `Squash <n> Commits...`</details> <br>Where To Find Push Button:<br><img src="https://github.com/user-attachments/assets/a33daea2-9572-42d1-b2fd-77659d1e4b12"> </details>
 
     **HOWTO:**<br>The Push button is contextual, it will apear to the right of the Current Branch Button, when you have unpushed Commits.<br>
 
+<br>
+
 ### Ending
 
-1. **Pull Request:**<br>
-    - You will want to make a Pull Request Once your feature is complete and you want to add it to the core game, or if you want others to feedback on it you will make a Draft Pull Request (made same as normal PR, but at the create pull request button has a dropdown list)
+1. <details> <summary><b>Pull Request:</b></summary>A Pull Request is you requesting to add the changes you have made on your Branch to Another Branch, in our case you will most likely want to Request to pull From your Work Branch to `Beyond-All-Reason/Master` Branch to contribute back to the game.<br><br><b>WHEN TO PR:<b/>You will want to make a Pull Reqest when your feature is complete.<br>Alternatively, you will make a Pull Request or a Draft Pull Request when you need external input on the changes, as to make it easier on others to see and test.<br><br>Draft Pull Requests are made like a normal PR, the Create Pull Request after the form has a Drop Down on the right side.</details>
 
     **HOWTO:**<br>To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
     Alternatively or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Current Branch Menu, and the last option says: Create Pull Request, this opens up the website.<br>
 
-    **Merge Conflicts:**<br>
-    The Github Website may mention a Merge Conflict, if it is simple enough The Core Team Member or Admin may resolve it themselves before merging.<br>
-    Alternatively, to deal with a merge conflict, go to github desktop, press Fetch Orgin (It might be in the drop down menu to the right of the Current Branch button), then in the Top Menu Bar go to Branch (not current branch), and **`Update from upstream/master`**.
+    <details> <summary><b>Merge Conflicts:</b></summary>The Github Website may mention a Merge Conflict, if it is simple enough The Core Team Member or Admin may resolve it themselves before merging.<br>Alternatively, to deal with a merge conflict, go to github desktop, press Fetch Orgin (It might be in the drop down menu to the right of the Current Branch button), then in the Top Menu Bar go to Branch (not current branch), and <b>`Update from upstream/master`</b>.</details>
+
+<br>
 
 2. **Review:**<br>
     - A fellow Contributor, Core Team member, or Admin will hopefully review your PR, if it is all good they will either **approve** it, or if within their power and area, they'll **Merge** it. If approved, but not merged it will get merged by another Core Team member or Admin.<br>
@@ -299,6 +303,8 @@ IDEA --> WORKFLOW
     **Alternativly:**<br>
     - Alternatively, your PR may have **Changes Requested** (or unlikely rejected and closed). This feedback will be visible on the PR page and/or within the Files Tab of the PR page within the context of the code. If this happens You should go back to itterate on the feedback, commit, and push.<br>
     - You shouldn't need to reopen the PR, only mark requested changes as resolved as you address them, and request a re-review once fully addressed.
+
+<br>
 
 3. **Cleanup:**<br>
     Once the Pull Request has been merged it is pretty safe to delete both the local and online version of the relevant branch.
