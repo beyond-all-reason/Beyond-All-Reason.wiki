@@ -201,6 +201,12 @@ To best use this Editor:<br>
 `-   `right click on your BAR.sdd folder, and press the new option: **`Open with Code`**.<br>
 `-or-`In Github Desktop go to **`Repository`** in the top menu bar, and **`Open in Visual Studio Code`**.<br>
 
+## More Resources:
+
+Additional Resources / Information can be found here:
+- https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links
+- Out Discord Server:<br>https://discord.gg/beyond-all-reason
+
 <br><br><br>
 
 ***
