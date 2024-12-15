@@ -326,7 +326,7 @@ IDEA --> WORKFLOW
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
 1. To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br><br>
-    **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>![ZoomInOnThat4](https://github.com/user-attachments/assets/2fc7b6a8-fe53-47a0-a152-8784b7574949)<br><br><br><br>
+    **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>![ZoomInOnThat4](https://github.com/user-attachments/assets/0b15508e-ebb4-4e64-8f86-dacc073c666b)<br><br>
 2. Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Comment**, or **Approving** Review.<br><br>
     **HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.<br>Then in the Top Right you may confirm your pr, with an optional message, and marking it as one of the 3 options: **Blocking**, **Comment**, or **Approving**.
 
