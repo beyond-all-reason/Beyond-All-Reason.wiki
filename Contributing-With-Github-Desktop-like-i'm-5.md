@@ -299,6 +299,7 @@ IDEA --> WORKFLOW
     **HOWTO:**<br>To make a Pull Request (PR) you can either go to the website of either your fork, or its parent repo. Github will suggest that you make a PR in a large yellow box.<br>
     Alternatively or in Github Desktop, in the top **Menu Bar** select **Branch** (alt + B), not the Current Branch Menu, and the last option says: Create Pull Request, this opens up the website.<br>
 
+
     <details> <summary><b>Merge Conflicts:</b></summary>The Github Website may mention a Merge Conflict, if it is simple enough The Core Team Member or Admin may resolve it themselves before merging.<br>Alternatively, to deal with a merge conflict, go to github desktop, press Fetch Orgin (It might be in the drop down menu to the right of the Current Branch button), then in the Top Menu Bar go to Branch (not current branch), and <b>`Update from upstream/master`</b>.</details>
 
 <br>
@@ -325,7 +326,7 @@ IDEA --> WORKFLOW
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
 1. To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br><br>
-    **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br><br>
+    **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>![ZoomInOnThat4](https://github.com/user-attachments/assets/2fc7b6a8-fe53-47a0-a152-8784b7574949)<br><br><br><br>
 2. Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Comment**, or **Approving** Review.<br><br>
     **HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.<br>Then in the Top Right you may confirm your pr, with an optional message, and marking it as one of the 3 options: **Blocking**, **Comment**, or **Approving**.
 
