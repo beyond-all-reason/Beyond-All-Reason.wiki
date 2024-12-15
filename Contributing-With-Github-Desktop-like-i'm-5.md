@@ -5,9 +5,10 @@ It is split into two parts, **the inital setup that you should only ever need to
 <sub>*and Useful Tools.</sub>
 
 ## TABLE OF CONTENTS
-### [1. Setting Up w/ Github Desktop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop>)
-### [2. Useful Tools, Links, & Commands](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links>)
-### [3. Contribution Loop](<https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop>)
+### [1. Setting Up w/ Github Desktop](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#setup-w-github-desktop)
+### [2. Useful Tools, Links, & Commands](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#useful-tools-and-links)
+### [3. Contribution Loop](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#contribution-loop)
+### [4. Reviewing PRs](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#reviewing-other-prs--collaboration)
 
 <br><br><br>
 
@@ -323,18 +324,17 @@ IDEA --> WORKFLOW
 
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
-To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br>
-**HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>
-<br>
-Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Neutral**, or **Approving** Review.<br>
-**HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.
+1. To TEST a Pending Pull Request on your machine, you can set your local Github Desktop to the pending PR.<br><br>
+    **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br><br>
+2. Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Comment**, or **Approving** Review.<br><br>
+    **HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.<br>Then in the Top Right you may confirm your pr, with an optional message, and marking it as one of the 3 options: **Blocking**, **Comment**, or **Approving**.
 
-### Opening Someone's NON-PR Branch
+<details> <summary><h3>Opening Someone's NON-PR Branch</h3></summary>
 
-You can pull Branches from someone else's Fork, unfortunately to do so you have to perform some Command Line Activity.
+You can pull Branches from someone else's Fork, unfortunately to do so you have to perform some Command Line Activity.<br>
 
 1. Get the link to their Repository.<br>
-    This will typically be: `https://github.com/` + `<Their Github Name>` + `/Beyond-All-Reason`
+    This will typically be: `https://github.com/` + `<Their Github Name>` + `/Beyond-All-Reason`<br>
 
 2. Open The Command Line<br>
     Press the Top Menu Bar of Github Desktop, Repository, Open in Command Prompt.
@@ -371,3 +371,5 @@ git remote add robert https://github.com/robertthepie/Beyond-All-Reason
 git fetch robert
 git remote remove robert
 ```
+
+</details>
