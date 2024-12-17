@@ -50,16 +50,19 @@ local widgetName = "Blueprint"
 local widget
 
 function skip()
-    -- here we are checking to see if the game started
-    -- just an example since normally the test_runner will make sure the game already started before running the test
+    -- Here we are checking to see if the game started.
+    -- Just an example since normally the test_runner will make sure the game already started before
+    -- running the test.
     return Spring.GetGameFrame() > 0
 end
 
 function setup()
-    -- use this to clear the map and make sure there's nothing unexpected around left over from other tests
+    -- Use this to clear the map and make sure there's nothing unexpected around left over from other
+    -- tests.
     Test.clearMap()
 
-    -- use this to fetch a widget and enable 'locals' access, this gives access to top level locals from the widget file
+    -- Use this to fetch a widget and enable 'locals' access, this gives access to top level locals
+    -- from the widget file.
     widget = Test.prepareWidget(widgetName)
 end
 
@@ -69,12 +72,13 @@ function cleanup()
 end
 
 function test()
-    -- an example simple test (has nothing to do with the above widget so as to not complicate the example)
+    -- An example simple test (has nothing to do with the above widget so as to not complicate the example)
     local x, z = Game.mapSizeX / 2, Game.mapSizeZ / 2
     local y = SyncedProxy.Spring.GetGroundHeight(x, z)
     local teamID = Spring.GetMyTeamID()
     local unitID = SyncedProxy.Spring.CreateUnit("armpw", x, y, z, 1, teamID)
-    -- now comes the heart of tests, the asserts. they will check some condition and abort the test with an error message if the condition
+    -- now comes the heart of tests, the asserts. they will check some condition and abort the test with
+    -- an error message if the condition.
     -- is false or nil.
     assert(unitID)
     assert(Spring.ValidUnitID(unitID))
