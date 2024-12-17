@@ -116,9 +116,31 @@ Exports the following methods:
 
 Methods to register callins and wait for them to be called and do specific tests inside them.
 
-* Test.expectCallin(name, countOnly): Use this inside `setup` if you will need to use `name` callin.
-* Test.waitUntilCallin(name, predicate, timeout, count): Wait until the `name` callin is called by the engine, and then see if the `predicate` function returns `true`. Set a `timeout` for a maximum number of frames. Use `count` when you want `predicate` to be counted for a certain number of successes. `predicate` here can be set to nil, and then it will just wait for the first call, or for `count` number of calls if you specified that.
-* Test.waitUntilCallinArgs(name, expectedArgs, timeout, count): Wait until the `name` callin runs, and then compare `expectedArgs` (table-array) to the ones passed to the callin. Any `nil` arguments inside `expectedArgs` will be skipped, and the other ones will be required to match the ones from the callin. Set a `timeout` for a maximum number of frames. Use `count` when you want the match to be done a certain number of times instead of just one.
+##### Test.expectCallin
+
+`Test.expectCallin(name, countOnly)`
+
+Use this inside `setup` if you will need to use `name` callin.
+
+##### Test.waitUntilCallin
+
+`Test.waitUntilCallin(name, predicate, timeout, count)`
+
+Wait until the `name` callin is called by the engine, and then see if the `predicate` function returns `true`. 
+
+Can also set a `timeout` for a maximum number of frames.
+
+Use `count` when you want `predicate` to be counted for a certain number of successes. `predicate` here can be set to nil, and then it will just wait for the first call, or for `count` number of calls if you specified that.
+
+##### Test.waitUntilCallinArgs
+
+`Test.waitUntilCallinArgs(name, expectedArgs, timeout, count)`
+
+Wait until the `name` callin runs, and then compare `expectedArgs` (table-array) to the ones passed to the callin.
+
+Any `nil` arguments inside `expectedArgs` will be skipped, and the other ones will be required to match the ones from the callin.
+
+Set a `timeout` for a maximum number of frames. Use `count` when you want the match to be done a certain number of times instead of just one.
 
 #### Object hooking
 
