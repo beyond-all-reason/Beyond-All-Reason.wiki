@@ -1,4 +1,4 @@
-## Softeware/Game Documentation:
+## Software/Game Documentation:
 
 - [Recoil documentation](https://beyond-all-reason.github.io/spring/guides)
 - [Old spring gamedev references](https://springrts.com/wiki/Gamedev:Main)
