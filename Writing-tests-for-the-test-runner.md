@@ -45,6 +45,7 @@ A more real-ish example with some code at the test top methods.
 ```LUA
 -- in case this is a widget test, it's good practice to add the name here
 local widgetName = "Blueprint"
+-- will be storing the widget here later so all functions have access to it
 local widget
 
 function skip()
