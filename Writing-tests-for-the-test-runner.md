@@ -6,7 +6,7 @@ This document explains the basics for using them, you should already be familiar
 
 ## Running the tests
 
-To run all tests, you need to write /runtests at the console. A single test, or set of tests can also be run by adding a parameter, like /runtests dgun.
+To run all tests, you need to write `/runtests` at the console. A single test, or set of tests can also be run by adding a parameter, like `/runtests dgun`.
 
 Note the parameter will match all files containing that pattern in the file name.
 
