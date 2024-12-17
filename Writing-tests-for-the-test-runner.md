@@ -114,12 +114,17 @@ Methods to register callins and wait for them to be called and do specific tests
 * Test.waitUntilCallin(name, predicate, timeout, count): Wait until the `name` callin is called by the engine, and then see if the `predicate` function returns `true`. Set a `timeout` for a maximum number of frames. Use `count` when you want `predicate` to be counted for a certain number of successes. `predicate` here can be set to nil, and then it will just wait for the first call, or for `count` number of calls if you specified that.
 * Test.waitUntilCallinArgs(name, expectedArgs, timeout, count): Wait until the `name` callin runs, and then compare `expectedArgs` (table-array) to the ones passed to the callin. Any `nil` arguments inside `expectedArgs` will be skipped, and the other ones will be required to match the ones from the callin. Set a `timeout` for a maximum number of frames. Use `count` when you want the match to be done a certain number of times instead of just one.
 
+#### Object hooking
+
+In some cases you might need to intercept or substitute calls to a method from a `widget` or any other object.
+
+* Test.spy(object, name, fn): Provide a function that will intercept all calls to `name` method inside `object`.
+* Test.mock(object, name, fn): Provide a function that will substitute all calls to `name` method inside `object`.
+
 #### Advanced methods
 
 Advanced methods you normally won't need.
 
-* Test.spy(...): ???
-* Test.mock(...): ???
 * Test.setUnsafeCallins(unsafe): Use this to avoid the need to use `expectCallin`, also in that mode the callin system won't be prerecording callin calls. This can be lighter for bigger tests, but also will mean you could miss some callins because they run before you called `waitUntilCallin*`. **Use with care**.
 
 #### Mostly for internal use
