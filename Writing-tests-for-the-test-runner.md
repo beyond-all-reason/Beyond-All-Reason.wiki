@@ -85,7 +85,9 @@ Check [luaui/Widgets/TestsExamples](https://github.com/beyond-all-reason/Beyond-
 
 ## The Testing api
 
-The test_runner provides some extra api to help in several common testing situations, it's accessed through the `Test`module. It also exports some extra globals, with functionality to run [synced code](#running-synced-code) and some [extra functions](#extra-assertions) not available elsewhere.
+The test_runner provides some extra api to help in several common testing situations, it's accessed through the `Test`module.
+
+It also exports some extra globals, with functionality to run [synced code](#running-synced-code) and some [extra functions](#extra-assertions) not available elsewhere.
 
 ### The `Test` module
 
