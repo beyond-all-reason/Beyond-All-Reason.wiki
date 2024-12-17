@@ -40,6 +40,7 @@ The test_runner will call those functions in the following order: skip, setup, t
 
 #### More advanced test structure
 
+A more real-ish example with some code at the test top methods.
 
 ```LUA
 -- in case this is a widget test, it's good practice to add the name here
