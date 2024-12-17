@@ -178,7 +178,7 @@ It will return an object with the following fields:
 
 Advanced methods you normally won't need.
 
-* Test.setUnsafeCallins(unsafe): Use this to avoid the need to use `expectCallin`, also in that mode the callin system won't be prerecording callin calls. This can be lighter for bigger tests, but also will mean you could miss some callins because they run before you called `waitUntilCallin*`. **Use with care**.
+* Test.setUnsafeCallins(unsafe)<br>Use this to avoid the need to use `expectCallin`, also in that mode the callin system won't be prerecording callin calls. This can be lighter for bigger tests, but also will mean you could miss some callins because they run before you called `waitUntilCallin*`. **Use with care**.
 
 #### Mostly for internal use
 
@@ -186,11 +186,11 @@ These ones are usually cleanup methods, and the test_runner will call them autom
 
 In some cases you might need to call them yourself, so here they are.
 
-* Test.unexpectCallin(name): Use this when you're done using a callin
-* Test.clearCallins(): Clear all registered callins.
-* Test.clearCallinBuffer(name): Clear the callin buffer for `callin`. Normally the test_runner is recording previous calls to the callin, use this when you need to clear that so your `waitForCallin` will be triggered by new events only.
-* Test.restoreWidget(widgetName): Use this to restore a widget to its normal state after using prepareWidget.
-* Test.restoreWidgets(): Use this to restore all widgets that used prepareWidget.
+* Test.unexpectCallin(name)<br>Use this when you're done using a callin
+* Test.clearCallins()<br>Clear all registered callins.
+* Test.clearCallinBuffer(name)<br>Clear the callin buffer for `callin`. Normally the test_runner is recording previous calls to the callin, use this when you need to clear that so your `waitForCallin` will be triggered by new events only.
+* Test.restoreWidget(widgetName)<br>Use this to restore a widget to its normal state after using prepareWidget.
+* Test.restoreWidgets()<br>Use this to restore all widgets that used prepareWidget.
 
 ### Running synced code
 
