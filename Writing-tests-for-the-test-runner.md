@@ -68,9 +68,12 @@ end
 
 function cleanup()
     -- It's good practice to cleanup after the test too.
-    -- Note you don't need to cleanup locals in the test since they will be automatically cleaned when the test ends.
-    -- Just need to cleanup game related things. Generally Test.clearMap() will do everything needed, but for example
-    -- if you changed the camera position you might want to restore that, things like that.
+    --
+    -- Note you don't need to cleanup locals in the test since they will be automatically cleaned up
+    -- when the test ends.
+    -- 
+    -- Just need to cleanup game related things. Generally Test.clearMap() will do everything needed,
+    -- but for example if you changed the camera position you might want to restore that, things like that.
     Test.clearMap()
 end
 
