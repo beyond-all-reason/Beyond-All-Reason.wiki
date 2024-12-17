@@ -98,7 +98,7 @@ Exports the following methods:
 * Test.clearMap(): Destroys all units in the map.
 * Test.prepareWidget(widgetName): Returns a widget with locals enabled.
 
-### Wait methods
+#### Wait methods
 
 **important**: you can't use `SyncedRun` or `SyncedProxy` inside these methods.
 
@@ -106,7 +106,7 @@ Exports the following methods:
 * Test.waitFrames(frames): Make the test wait a `frames` number of frames.
 * Test.waitTime(milliseconds, timeout): Make the test wait the specified `milliseconds`, or `timeout` frames, whatever happens earlier.
 
-### Callin methods
+#### Callin methods
 
 Methods to register callins and wait for them to be called and do specific tests inside them.
 
@@ -114,7 +114,7 @@ Methods to register callins and wait for them to be called and do specific tests
 * Test.waitUntilCallin(name, predicate, timeout, count): Wait until the `name` callin is called by the engine, and then see if the `predicate` function returns `true`. Set a `timeout` for a maximum number of frames. Use `count` when you want `predicate` to be counted for a certain number of successes. `predicate` here can be set to nil, and then it will just wait for the first call, or for `count` number of calls if you specified that.
 * Test.waitUntilCallinArgs(name, expectedArgs, timeout, count): Wait until the `name` callin runs, and then compare `expectedArgs` (table-array) to the ones passed to the callin. Any `nil` arguments inside `expectedArgs` will be skipped, and the other ones will be required to match the ones from the callin. Set a `timeout` for a maximum number of frames. Use `count` when you want the match to be done a certain number of times instead of just one.
 
-### Advanced methods
+#### Advanced methods
 
 Advanced methods you normally won't need.
 
@@ -122,7 +122,7 @@ Advanced methods you normally won't need.
 * Test.mock(...): ???
 * Test.setUnsafeCallins(unsafe): Use this to avoid the need to use `expectCallin`, also in that mode the callin system won't be prerecording callin calls. This can be lighter for bigger tests, but also will mean you could miss some callins because they run before you called `waitUntilCallin*`. **Use with care**.
 
-### Mostly for internal use
+#### Mostly for internal use
 
 These ones are usually cleanup methods, and the test_runner will call them automatically for you.
 
@@ -134,7 +134,7 @@ In some cases you might need to call them yourself, so here they are.
 * Test.restoreWidget(widgetName): Use this to restore a widget to its normal state after using prepareWidget.
 * Test.restoreWidgets(): Use this to restore all widgets that used prepareWidget.
 
-## Running synced code
+### Running synced code
 
 To create tests you will be needing to run some synced code, since otherwise due to the permissioned lua api you won't be allowed to do most things, like creating enemies or testing shadowed parts of the map.
 
@@ -142,7 +142,7 @@ The test_runner provides two methods to accomplish this: `SyncedProxy` and `Sync
 
 Note for the moment you can't use pcall inside these methods.
 
-### SyncedProxy
+#### SyncedProxy
 
 SyncedProxy can be used as prefix to any `Spring.*` call, and that will make the call happen in synced space.
 
@@ -154,7 +154,7 @@ local unitID = SyncedProxy.Spring.CreateUnit("armpw", x, y, z, 1, teamID)
 
 SyncedProxy adds a lot of overhead for every call, so when you need a lot of synced run you can use `SyncedRun`
 
-### SyncedRun
+#### SyncedRun
 
 SyncedRun will run a function you provide in synced space. This is very convenient, but has the drawback the function won't accept any arguments, instead it will give you access to the synced locals from the test you're running.
 
@@ -171,13 +171,13 @@ end)
 
 ```
 
-## Extra assertions
+### Extra assertions
 
 Besides `assert`, already provided by lua, the test environment provides a few extra assertions you can use.
 
 These are defined at `common/testing/assertions.lua`.
 
-### assertTablesEqual(table1, table2, margin, visited, path)
+#### assertTablesEqual(table1, table2, margin, visited, path)
 
 Compare if two tables are equal.
 
@@ -186,7 +186,7 @@ Compare if two tables are equal.
 - visited: optional array where visited items will be returned
 - path: optional path array to test inside the array
 
-### assertSuccessBefore
+#### assertSuccessBefore
 
 `assertSuccessBefore(seconds, frames, fn, errorMsg)`
 
@@ -195,7 +195,7 @@ Assert the given `fn` returns trueish before `seconds`, tested every `frames` nu
 fn will be called every 'frames' game frames.
 errorMsg can be set to customize the error message preface.
 
-### assertThrows
+#### assertThrows
 
 **important:** You can't use `SyncedProxy`, `SyncedRun` or the `Test.waitUntil*` methods inside this.
 
@@ -203,7 +203,7 @@ errorMsg can be set to customize the error message preface.
 
 Assert the given `fn` throws a lua error. Use `errorMsg` if you want a custom message when this fails.
 
-### assertThrowsMessage
+#### assertThrowsMessage
 
 **important:** You can't use `SyncedProxy`, `SyncedRun` or the `Test.waitUntil*` methods inside this.
 
