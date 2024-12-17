@@ -20,6 +20,7 @@ This is the basic structure for a test file:
 
 ```LUA
 -- skip allows adding some checks to see if the test should run
+-- it should return true otherwise the method will be skipped
 function skip()
 end
 
@@ -73,7 +74,8 @@ function test()
     local y = SyncedProxy.Spring.GetGroundHeight(x, z)
     local teamID = Spring.GetMyTeamID()
     local unitID = SyncedProxy.Spring.CreateUnit("armpw", x, y, z, 1, teamID)
-    -- now comes the heart of tests, the asserts. they will check some condition and abort the test with an error message if the condition is false or nil.
+    -- now comes the heart of tests, the asserts. they will check some condition and abort the test with an error message if the condition
+    -- is false or nil.
     assert(unitID)
     assert(Spring.ValidUnitID(unitID))
 end
