@@ -85,7 +85,7 @@ Check [luaui/Widgets/TestsExamples](https://github.com/beyond-all-reason/Beyond-
 
 ## The Testing api
 
-The test_runner provides some extra api to help in several common testing situations, it's accessed through the `Test`module. It also exports some extra globals, with functionality to run `synced code` and some extra functions not available elsewhere.
+The test_runner provides some extra api to help in several common testing situations, it's accessed through the `Test`module. It also exports some extra globals, with functionality to run [synced code](#running-synced-code) and some [extra functions](#extra-assertions) not available elsewhere.
 
 ### The `Test` module
 
@@ -98,13 +98,15 @@ Exports the following methods:
 
 ### Wait methods
 
-Note you can't use Synced* inside these methods.
+**important**: you can't use `SyncedRun` or `SyncedProxy` inside these methods.
 
 * Test.waitUntil(f, timeout): Wait until function `f` is called, or `timeout` frames have passed.
 * Test.waitFrames(frames): Make the test wait a `frames` number of frames.
 * Test.waitTime(milliseconds, timeout): Make the test wait the specified `milliseconds`, or `timeout` frames, whatever happens earlier.
 
 ### Callin methods
+
+Methods to register callins and wait for them to be called and do specific tests inside them.
 
 * Test.expectCallin(name, countOnly): Use this inside `setup` if you will need to use `name` callin.
 * Test.waitUntilCallin(name, predicate, timeout, count): Wait until the `name` callin is called by the engine, and then see if the `predicate` function returns `true`. Set a `timeout` for a maximum number of frames. Use `count` when you want `predicate` to be counted for a certain number of successes. `predicate` here can be set to nil, and then it will just wait for the first call, or for `count` number of calls if you specified that.
