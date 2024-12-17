@@ -107,16 +107,16 @@ Exports the following methods:
 
 #### Basic methods
 
-* Test.clearMap(): Destroys all units in the map.
-* Test.prepareWidget(widgetName): Returns a widget with locals enabled.
+* Test.clearMap():<br>Destroys all units in the map.
+* Test.prepareWidget(widgetName):<br>Returns a widget with locals enabled.
 
 #### Wait methods
 
 **important**: you can't use `SyncedRun` or `SyncedProxy` inside these methods.
 
-* Test.waitUntil(f, timeout): Wait until function `f` is called, or `timeout` frames have passed.
-* Test.waitFrames(frames): Make the test wait a `frames` number of frames.
-* Test.waitTime(milliseconds, timeout): Make the test wait the specified `milliseconds`, or `timeout` frames, whatever happens earlier.
+* Test.waitUntil(f, timeout):<br>Wait until function `f` is called, or `timeout` frames have passed.
+* Test.waitFrames(frames):<br>Make the test wait a `frames` number of frames.
+* Test.waitTime(milliseconds, timeout):<br>Make the test wait the specified `milliseconds`, or `timeout` frames, whatever happens earlier.
 
 #### Callin methods
 
