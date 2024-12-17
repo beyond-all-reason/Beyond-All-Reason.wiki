@@ -156,7 +156,7 @@ SyncedProxy adds a lot of overhead for every call, so when you need a lot of syn
 
 #### SyncedRun
 
-SyncedRun will run a function you provide in synced space. This is very convenient, but has the drawback the function won't accept any arguments, instead it will give you access to the synced locals from the test you're running.
+SyncedRun will run a function you provide in synced space. This is very convenient, but has the drawback the function won't accept any arguments, instead it will give you access to the locals from the test you're running.
 
 It will also return whatever the function you pass to it returns.
 
