@@ -116,10 +116,29 @@ Methods to register callins and wait for them to be called and do specific tests
 
 #### Object hooking
 
-In some cases you might need to intercept or substitute calls to a method from a `widget` or any other object.
+In some cases you might need to spy or substitute calls to a method from a `widget` or any other object.
 
-* Test.spy(object, name, fn): Provide a function that will intercept all calls to `name` method inside `object`.
-* Test.mock(object, name, fn): Provide a function that will substitute all calls to `name` method inside `object`.
+##### Test.spy
+
+`local spyObj = Test.spy(object, name)`
+
+Spy all calls to `name` method inside `object`.
+
+It will return a `spyObj` object, with the following fields:
+
+* spyObj.calls: the number of times the method was called
+
+##### Test.mock
+
+`local mockObj = Test.mock(object, name, fn)`
+
+Provide a function `fn` that will substitute all calls to `name` method inside `object`.
+
+It will return an object with the following fields:
+
+* mockObj.original: the original method
+* mockObj.calls: the number of times the method was called
+* mockObj.remove(): call this to remove your mock
 
 #### Advanced methods
 
