@@ -39,6 +39,8 @@ end
 
 The test_runner will call those functions in the following order: skip, setup, test, cleanup.
 
+When not needing any of the functions then it's not required to add them to the test.
+
 #### More advanced test structure
 
 A more real-ish example with some code at the test top methods.
