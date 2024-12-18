@@ -20,7 +20,7 @@ This is the basic structure for a test file:
 
 ```LUA
 -- skip allows adding some checks to see if the test should run
--- it should return true otherwise the method will be skipped
+-- it should return false otherwise the method will be skipped
 function skip()
 end
 
@@ -53,7 +53,7 @@ function skip()
     -- Here we are checking to see if the game started.
     -- Just an example since normally the test_runner will make sure the game already started before
     -- running the test.
-    return Spring.GetGameFrame() > 0
+    return Spring.GetGameFrame() <= 0
 end
 
 function setup()
