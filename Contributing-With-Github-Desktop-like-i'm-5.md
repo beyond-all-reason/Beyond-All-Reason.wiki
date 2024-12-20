@@ -140,7 +140,7 @@ Then near the bottom you will find a `Singleplayer` optinon, set it to `Beyond A
 <br>
 Now if you go into skirmish singleplayer, (it may take a minute or two after pressing the button) it will show the version as **`BAR $VERSION`** instead of the normal: BAR-(number of commits)-(commit hash).<br>
 <br>
-If the **update** is shown as missing instead of Ready: **[Veryfing File Path Section](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#-expand-verifying-file-path-)**
+If the **update** is shown as missing instead of Ready: **[Veryfing File Path Section](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Contributing-With-Github-Desktop-like-i'm-5#-expand-verifying-file-path--common-issues-)**
 
 Launch the game, press enter, and type `/widgetselector` to open and add the widget selector to your **`F11`** key.<br>
 Next in this widget selector Search for `Auto Cheat` and enable it.<br>
