@@ -321,7 +321,11 @@ IDEA --> WORKFLOW
 
 ## Reviewing Other PRs & Collaboration
 
-### Opening & Reviewing a Pull Request
+Git isn't limited to solely pulling and viewing your own Repositories.<br>
+You can also pull other's pending Pull Requests and Branches to view, review, and/or contribute to them.<br>
+The next subheader covers viewing pending PRs, while the one after covers viewing non-pr branches of other BAR forks.
+
+<details open> <summary> <h3>Opening & Reviewing a Pull Request<h3> </summary>
 
 PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pulls
 <br><br>
@@ -329,6 +333,8 @@ PRs can be found here https://github.com/beyond-all-reason/Beyond-All-Reason/pul
     **HOWTO:**<br>Select the Current Branch menu at the top, swith the tab to "Pull requests", and select the relevant PR.<br>![ZoomInOnThat4](https://github.com/user-attachments/assets/0b15508e-ebb4-4e64-8f86-dacc073c666b)<br><br>
 2. Afterwards, on the website you can either comment on the pr, or provide a proper **Blocking**, **Comment**, or **Approving** Review.<br><br>
     **HOWTO:**<br>To make such an offical review, you need to switch to the Files Changed of the PR, where you'll be able to mark specific code to request a change, or mark the PR as approved and tested by you.<br>Then in the Top Right you may confirm your pr, with an optional message, and marking it as one of the 3 options: **Blocking**, **Comment**, or **Approving**.
+
+</details>
 
 <details> <summary><h3>Opening Someone's NON-PR Branch</h3></summary>
 
