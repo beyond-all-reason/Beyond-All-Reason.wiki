@@ -5,6 +5,14 @@
 - [Old Spring Lua documentation](https://springrts.com/wiki/Lua:Main)
 - [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
 
+### Performance Profiling
+
+- Gadgets / Engine profiling:<br>
+    https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling
+- For Widgets, open the widgets menu: `/widgetselector`/F11, and then find Widget Profiler and/or Profiler Histograms
+- Unsynced Gaget / Widgets should also have access to `os.clock()`
+
+
 ## Modeling
 
 - Blender Plugin for Import/Export of S3O:<br>
@@ -16,10 +24,17 @@
 
 ## Animation
 
+### Code editing:
+
 - Code Compiler:<br>
     https://github.com/beyond-all-reason/BARScriptCompiler
-- Code Doc, Scroll Down to: **Animation of units**:<br>
-    https://springrts.com/wiki/Gamedev:Main
+- VSCode bos Syntax Highligh
+    https://marketplace.visualstudio.com/items?itemName=chesiren.bos-language-support
+
+### Documentation:
+
+- Code Doc, COB Animations (Antiquated)
+    https://springrts.com/wiki/Gamedev:Main#Animation_of_units
 - Video Guide:<br>
     https://www.youtube.com/watch?v=DaMLNfOR6KU&feature=youtu.be 
 - Walking Animations / Inverse Kinematics:<br>
