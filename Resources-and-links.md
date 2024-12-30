@@ -33,7 +33,7 @@
 
 ### Documentation:
 
-- Code Doc, COB Animations (Antiquated)
+- Code Doc, COB Animations (Antiquated):<br>
     https://springrts.com/wiki/Gamedev:Main#Animation_of_units
 - Video Guide:<br>
     https://www.youtube.com/watch?v=DaMLNfOR6KU&feature=youtu.be 
