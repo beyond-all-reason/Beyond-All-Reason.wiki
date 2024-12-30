@@ -28,7 +28,7 @@
 
 - Code Compiler:<br>
     https://github.com/beyond-all-reason/BARScriptCompiler
-- VSCode bos Syntax Highligh
+- VSCode bos Syntax Highligh:<br>
     https://marketplace.visualstudio.com/items?itemName=chesiren.bos-language-support
 
 ### Documentation:
