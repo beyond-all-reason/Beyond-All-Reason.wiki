@@ -67,6 +67,24 @@ return {
 }
 ```
 
+## Custom Params
+
+Custom Params are parameters that don't get used by the engine, instead they are parameters we pass from the Unit Def to gadgets (and sometimes widgets?) in the game for behaviours added to BAR specifically.
+Custom Params exist in two places, the Unit Def, and the Weapon Def, for parameters that apply to custom unit behaviours and custom weapon behaviorus.
+The table is spelled fully lower case in PreGame loading, so `customparams` in UnitDefs, tweakUnits, tweakDefs, and allDefsPost. While spelled in cammelCase, `customParams`, in gadget and widget space.
+
+<b>Unit Def Custom Params<b\b>
+`iscommander` : This unit is a commander, the loose/win condition in most matches
+`objectify` : This unit is insignificant, e.g. Walls, and uhh, T2 walls
+`metal_extractor` : IGNORE, we use UnitDef `extractsMetal` engine param
+`solar` : IGNORE, we use UnitDef `energyupkeep` set to negative for toggleable solars (can close), tidalGenerator for sea based, and/or energyMake for constant generator
+`energyconv_efficiency` : Converts Energy To Metal, set it to metal to make / (divided by) energy cost per metal, per second(?)
+`onoffname` : Replaces the on/off command with a custom name
+
+
+
+<b>Weapon Def Custom Params<b\b>
+
 # Modeling
 
 Bar models are stored in a proprietary file format, `.S3O`, but we also support (wip) the `.DAE` file format for skinned meshes.<br>
