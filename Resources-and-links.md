@@ -1,3 +1,18 @@
+# Table Of Contents:
+
+***
+
+1. [Software/Game-Documentation](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#softwaregame-documentation)
+2. [Performance Profiling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#performance-profiling)
+3. [Modeling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#modeling)
+4. [Animation](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#animation)
+
+***
+
+<br><br><br>
+
+***
+
 ## Software/Game Documentation:
 
 - [Recoil documentation](https://beyond-all-reason.github.io/spring/guides)
@@ -5,13 +20,60 @@
 - [Old Spring Lua documentation](https://springrts.com/wiki/Lua:Main)
 - [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
 
-### Performance Profiling
+<br><br>
 
-- Gadgets / Engine profiling:<br>
-    https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling
-- For Widgets, open the widgets menu: `/widgetselector`/F11, and then find Widget Profiler and/or Profiler Histograms
-- Unsynced Gaget / Widgets should also have access to `os.clock()`
+***
 
+## Performance Profiling
+
+### Gadget Profiling
+
+For Gadget (and engine) Profiling you can use Tracy and Tracy Zones, see:<br>
+https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling
+
+<br>
+
+### Widget and Unsynced Gadget Profiling
+
+For Widgets we have a Profiler Widget, to acess it:
+
+1. open the widgets menu: `/widgetselector`, or /F11 if you have previously used the widget selector
+2. Find Widget Profiler and/or Profiler Histograms
+
+Alternatively, you can use the GetTimer or GetTimerMicros to measure time to complete of the function
+
+<details>
+
+<summary>Sample Code with GetTimer/GetTimerMicors</summary>
+
+Code Written by Badosu:
+
+```lua
+-- Get the timer
+local spGetTimer = Spring.GetTimer
+
+-- Try to swap the timer for a more accurate one
+local highres = nil
+if Spring.GetTimerMicros and  Spring.GetConfigInt("UseHighResTimer", 0) == 1 then
+	spGetTimer = Spring.GetTimerMicros
+	highres = true
+end
+
+function widget:Update()
+	local startTimer = spGetTimer()
+
+	update()
+
+	Spring.Echo('Update time:', Spring.DiffTimers(spGetTimer(), startTimer, nil, highres))
+end
+
+```
+
+</details>
+
+<br><br>
+
+***
 
 ## Modeling
 
@@ -22,6 +84,10 @@
 - Old Conveter Obj2S3O:<br>
     https://github.com/beyond-all-reason/OBJ2S3O
 
+<br><br>
+
+***
+
 ## Animation
 
 ### Code editing:
@@ -30,6 +96,8 @@
     https://github.com/beyond-all-reason/BARScriptCompiler
 - VSCode bos Syntax Highligh:<br>
     https://marketplace.visualstudio.com/items?itemName=chesiren.bos-language-support
+
+<br><br>
 
 ### Documentation:
 
