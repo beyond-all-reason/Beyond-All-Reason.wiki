@@ -28,48 +28,48 @@
 
 ### Gadget Profiling
 
-For Gadget (and engine) Profiling you can use Tracy and Tracy Zones, see:<br>
-https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling
-
-<br>
+- For Gadget (and engine) Profiling you can use Tracy and Tracy Zones, see:<br>
+    https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling <br>
+- (Not Recommended) Alternatively, If you wish to avoid using Tracy,<br>
+    you may consider calling into unsynced and have unsynced time and log, see:<br>
+    https://springrts.com/wiki/Lua_sync_to_unsync
 
 ### Widget and Unsynced Gadget Profiling
 
-For Widgets we have a Profiler Widget, to acess it:
+- For Widgets we have a Profiler Widget, to acess it:
 
-1. open the widgets menu: `/widgetselector`, or /F11 if you have previously used the widget selector
-2. Find Widget Profiler and/or Profiler Histograms
+    1\. open the widgets menu: `/widgetselector`, or /F11 if you have previously used the widget selector<br>
+    2\. Find Widget Profiler and/or Profiler Histograms
 
-Alternatively, you can use the GetTimer or GetTimerMicros to measure time to complete of the function
+- Alternatively, you can use the GetTimer or GetTimerMicros to measure time to complete of the function
+    <details>
 
-<details>
+    <summary><b>[EXPAND]</b> Sample Code with GetTimer/GetTimerMicors</summary>
 
-<summary>Sample Code with GetTimer/GetTimerMicors</summary>
+    Code Written by Badosu:
 
-Code Written by Badosu:
-
-```lua
--- Get the timer
-local spGetTimer = Spring.GetTimer
-
--- Try to swap the timer for a more accurate one
-local highres = nil
-if Spring.GetTimerMicros and  Spring.GetConfigInt("UseHighResTimer", 0) == 1 then
-	spGetTimer = Spring.GetTimerMicros
-	highres = true
-end
-
-function widget:Update()
-	local startTimer = spGetTimer()
-
-	update()
-
-	Spring.Echo('Update time:', Spring.DiffTimers(spGetTimer(), startTimer, nil, highres))
-end
-
-```
-
-</details>
+    ```lua
+    -- Get the timer
+    local spGetTimer = Spring.GetTimer
+    
+    -- Try to swap the timer for a more accurate one
+    local highres = nil
+    if Spring.GetTimerMicros and  Spring.GetConfigInt("UseHighResTimer", 0) == 1 then
+    	spGetTimer = Spring.GetTimerMicros
+    	highres = true
+    end
+    
+    function widget:Update()
+    	local startTimer = spGetTimer()
+    
+    	update()
+    
+    	Spring.Echo('Update time:', Spring.DiffTimers(spGetTimer(), startTimer, nil, highres))
+    end
+    
+    ```
+    
+    </details>
 
 <br><br>
 
@@ -97,8 +97,6 @@ end
 - VSCode bos Syntax Highligh:<br>
     https://marketplace.visualstudio.com/items?itemName=chesiren.bos-language-support
 
-<br><br>
-
 ### Documentation:
 
 - Code Doc, COB Animations (Antiquated):<br>
@@ -108,3 +106,4 @@ end
 - Walking Animations / Inverse Kinematics:<br>
     https://docs.google.com/document/d/1-oMLkWHBhfN6a3a5aEZU6X02lY4aZE52nZRtrvIe4cM/edit?pli=1&tab=t.0#heading=h.1inhxwxdpmtt
 
+<br><br>
