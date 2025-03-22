@@ -2,6 +2,7 @@
 
 ***
 
+1. [BAR Offline LAN](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#BAR-Offline-LAN)
 1. [Software/Game-Documentation](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#softwaregame-documentation)
 2. [Performance Profiling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#performance-profiling)
 3. [Modeling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#modeling)
@@ -10,6 +11,15 @@
 ***
 
 <br><br><br>
+
+***
+
+## BAR Offline LAN
+
+- BAR LAN setup guides:<br>
+    https://github.com/Yaribz/SPADS/wiki#beyond-all-reason-specific
+
+<br><br>
 
 ***
 
