@@ -55,7 +55,7 @@ Then go to the `data` folder <sub>(the launcher's landing point)</sub>, and then
 - A textfile named `devmode`, or `devmode.txt` if you can see file extensions
 - A folder named `games`
 
-In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not to be missread as `ssd`.<br>
+In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not to be misread as `ssd`.<br>
 
 <br>
 
@@ -65,7 +65,7 @@ In the `games` folder create another folder named `BAR.sdd`, note the `sdd`, not
 
 <summary> <h4> [EXPAND] New Github Desktop Users </h4> </summary>
 
-If you are a new user you will have a List of Your Repostatories on the Left Half of the UI.<br>
+If you are a new user you will have a List of Your repositories on the Left Half of the UI.<br>
 - Select your fork of the repository: "`your_name/Beyond-All-Reason`", and press `Clone your_name/Beyond-All-Reason`.<br>
 - Set the Path to your **`BAR.sdd`** folder.
 
@@ -136,7 +136,7 @@ If you aren't seeing your changes in the game:
 Launch the game as normal, leave the launcher config as normal, set to `Alpha`.<br>
 <br>
 You will now see a new tab in the Settings panel of the main menu, Open this `Developer` Settings Tab.<br>
-Then near the bottom you will find a `Singleplayer` optinon, set it to `Beyond All Reason Dev`.<br>
+Then near the bottom you will find a `Singleplayer` option, set it to `Beyond All Reason Dev`.<br>
 <br>
 Now if you go into skirmish singleplayer, (it may take a minute or two after pressing the button) it will show the version as **`BAR $VERSION`** instead of the normal: BAR-(number of commits)-(commit hash).<br>
 <br>
