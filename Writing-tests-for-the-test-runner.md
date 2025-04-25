@@ -10,7 +10,7 @@ To run all tests, you need to write `/runtests` at the console. A single test, o
 
 Note the parameter will match all files containing that pattern in the file name.
 
-All tests are currently under [luaui/Widgets/Tests](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/Widgets/Tests). There are also introductory examples at [luaui/Widgets/TestsExamples](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/Widgets/TestsExamples).
+All tests are currently under [luaui/Tests](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/Tests). There are also introductory examples at [luaui/TestsExamples](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/TestsExamples).
 
 ### Writing tests
 
@@ -95,7 +95,7 @@ end
 
 ### Further examples
 
-Check [luaui/Widgets/TestsExamples](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/Widgets/TestsExamples)
+Check [luaui/TestsExamples](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/master/luaui/TestsExamples)
 
 ## The Testing api
 
@@ -273,6 +273,6 @@ Assert the given `fn` throws a lua error with a specific message `testMsg`. Use 
 
 Note this function will cut the normal prefix from lua traces, like for example, to test:
 
-`[string "LuaUI/Widgets/tests/selftests/test_assertions.lua"]:17: error2`
+`[string "LuaUI/tests/selftests/test_assertions.lua"]:17: error2`
 
 You must simply test for "error2". (ie, the actual error)
