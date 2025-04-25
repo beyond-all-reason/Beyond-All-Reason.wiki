@@ -2,7 +2,7 @@
 
 BAR has a framework for creating automatic tests to automatize checking the game features.
 
-This document explains the basics for using them, you should already be familiar with the [engine api](https://beyond-all-reason.github.io/spring/guides) and bar api extensions to understand everything here.
+This document explains the basics for using them, you should already be familiar with the [engine api](https://beyond-all-reason.github.io/RecoilEngine/guides) and bar api extensions to understand everything here.
 
 ## Running the tests
 
