@@ -25,7 +25,7 @@
 
 ## Software/Game Documentation:
 
-- [Recoil documentation](https://beyond-all-reason.github.io/spring/guides)
+- [Recoil documentation](https://beyond-all-reason.github.io/RecoilEngine/guides)
 - [Old spring gamedev references](https://springrts.com/wiki/Gamedev:Main)
 - [Old Spring Lua documentation](https://springrts.com/wiki/Lua:Main)
 - [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
@@ -39,7 +39,7 @@
 ### Gadget Profiling
 
 - For Gadget (and engine) Profiling you can use Tracy and Tracy Zones, see:<br>
-    https://github.com/beyond-all-reason/spring/wiki/Tracy-Profiling <br>
+    https://github.com/beyond-all-reason/RecoilEngine/wiki/Tracy-Profiling <br>
 - (Not Recommended) Alternatively, If you wish to avoid using Tracy,<br>
     you may consider calling into unsynced and have unsynced time and log, see:<br>
     https://springrts.com/wiki/Lua_sync_to_unsync
