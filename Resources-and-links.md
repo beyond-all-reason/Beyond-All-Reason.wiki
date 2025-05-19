@@ -1,39 +1,69 @@
 # Table Of Contents:
 
 ***
-
-1. [BAR Offline LAN](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#BAR-Offline-LAN)
-1. [Software/Game-Documentation](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#softwaregame-documentation)
-2. [Performance Profiling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#performance-profiling)
-3. [Modeling](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#modeling)
-4. [Animation](https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Resources-and-links#animation)
+<!-- TODO: Figure out better grouping / layout or if one is needed -->
+1. [For Users](#forUsers)
+    - [BAR Offline LAN](#BAR_LAN)
+    - [BAR Website](#BAR_Website)
+    - [BAR Discord](#BAR_Discord) - Where we all communicate both offically and unofficially
+1. [Software/Game-Documentation](#SOFTWARE)
+2. [Performance Profiling](#PERF)
+5. [Art, Promotion, Content Creation](#ART)
+    - [BAR Promo Kit](#BAR_PROMO)
+    - [Green Screen](#GREEN)
+3. [Modeling](#3D)
+4. [Animation](#ANIM)
 
 ***
 
-<br><br><br>
+<br><br><br><br><br><br>
 
 ***
 
-## BAR Offline LAN
+<a name="forUsers"></a>
+## For Users
 
-- BAR LAN setup guides:<br>
+<a name="BAR_LAN"></a>
+### BAR Offline LAN
+- For setting up BAR multiplayer see the following BAR LAN setup guides:<br>
     https://github.com/Yaribz/SPADS/wiki#beyond-all-reason-specific
 
-<br><br>
+<a name="BAR_Website"></a>
+### Offical BAR Website
+https://www.beyondallreason.info/
+
+<a name="BAR_Discord"></a>
+### Offical BAR Discord
+- This is where our community is, and where we are, for we are a part of our community and playerbase. <br>
+    You are most likely to get help of whatever varity you may need here, ranging from game issues, to getting guidance on contributing to the project. <br>
+    https://discord.gg/beyond-all-reason <br>
 
 ***
 
+<br><br><br><br><br><br>
+
+***
+
+<a name="SOFTWARE"></a>
 ## Software/Game Documentation:
 
+### Code Documentation
 - [Recoil documentation](https://beyond-all-reason.github.io/RecoilEngine/guides)
 - [Old spring gamedev references](https://springrts.com/wiki/Gamedev:Main)
 - [Old Spring Lua documentation](https://springrts.com/wiki/Lua:Main)
-- [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
 
-<br><br>
+### General Code Information
+- [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
+- [Code Quality Standards](https://docs.google.com/document/d/1aNethH48OPHycJgDBveIusOv2OrKMxNGF36dnwaZtwg/edit?usp=sharing)
+- [Game Design Team Document]\( <Link Goes HERE once public> )
 
 ***
 
+<br><br><br><br><br><br>
+
+***
+
+<a name="PERF"></a>
 ## Performance Profiling
 
 ### Gadget Profiling
@@ -81,10 +111,31 @@
     
     </details>
 
-<br><br>
+***
+
+<br><br><br><br><br><br>
 
 ***
 
+<a name="ART"></a>
+## Art, Promotion, Content Creation
+
+<a name="BAR_PROMO"></a>
+### Promo Kit
+- High Quality Screenshots, Renders, Game Logo(s), and many other assets you may wish for when making a Video about BAR <br>
+    https://drive.google.com/drive/folders/1oT_PVzho0Y5K2v_611K9bPAAg1dwMqCF
+<a name="GREEN"></a>
+### Green Screen Effect
+- For when you wish to take screenshots of things without the background. <br>
+    https://gist.github.com/Beherith/07f2f44e6593009b90ccefd97abd4760
+
+***
+
+<br><br><br><br><br><br>
+
+***
+
+<a name="3D"></a>
 ## Modeling
 
 - Blender Plugin for Import/Export of S3O:<br>
@@ -93,11 +144,16 @@
     https://mega.nz/file/bIxSHRBI#ihBXd27YbGVWFkM8edpbZ-1L351Me9VgbWKXXl4HAM0
 - Old Conveter Obj2S3O:<br>
     https://github.com/beyond-all-reason/OBJ2S3O
-
-<br><br>
+- Art Direction and Refrance: <br>
+    https://www.figma.com/file/aKpoYwJnOfGzOQ0JfkdBOaTm/BAR_units?type=design&node-id=0-1&mode=design&t=atbukbPglrxlypyv-0
 
 ***
 
+<br><br><br><br><br><br>
+
+***
+
+<a name="ANIM"></a>
 ## Animation
 
 ### Code editing:
@@ -116,4 +172,6 @@
 - Walking Animations / Inverse Kinematics:<br>
     https://docs.google.com/document/d/1-oMLkWHBhfN6a3a5aEZU6X02lY4aZE52nZRtrvIe4cM/edit?pli=1&tab=t.0#heading=h.1inhxwxdpmtt
 
-<br><br>
+***
+
+<br><br><br><br><br><br>
