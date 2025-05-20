@@ -7,7 +7,7 @@
     - [BAR Website](#BAR_Website)
     - [BAR Discord](#BAR_Discord) - Where we all communicate both offically and unofficially
 1. [Software/Game-Documentation](#SOFTWARE)
-2. [Performance Profiling](#PERF)
+2. [Testing & Performance Profiling](#PERF)
 5. [Art, Promotion, Content Creation](#ART)
     - [BAR Promo Kit](#BAR_PROMO)
     - [Green Screen](#GREEN)
@@ -64,7 +64,10 @@ https://www.beyondallreason.info/
 ***
 
 <a name="PERF"></a>
-## Performance Profiling
+## Testing Performance Profiling
+
+### Testing & Framework / Documentation
+- https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Writing-tests-for-the-test-runner
 
 ### Gadget Profiling
 
