@@ -7,6 +7,7 @@
     - [BAR Website](#BAR_Website)
     - [BAR Discord](#BAR_Discord) - Where we all communicate both offically and unofficially
 1. [Software/Game-Documentation](#SOFTWARE)
+    - [+Game Design Document](#GDT)
 2. [Testing & Performance Profiling](#PERF)
 5. [Art, Promotion, Content Creation](#ART)
     - [BAR Promo Kit](#BAR_PROMO)
@@ -55,7 +56,8 @@ https://www.beyondallreason.info/
 ### General Code Information
 - [Campaign documentation](https://docs.google.com/spreadsheets/d/1pE9qlWpst1b6GjsU08VbogjvuD7GwDkKm-VTIuuap8A/edit#gid=499140755)
 - [Code Quality Standards](https://docs.google.com/document/d/1aNethH48OPHycJgDBveIusOv2OrKMxNGF36dnwaZtwg/edit?usp=sharing)
-- [Game Design Team Document]\( <Link Goes HERE once public> )
+<a name="GDT"></a>
+- [Game Design Team Document](https://docs.google.com/document/d/1XdTLPgvAr7e1_PKf536Qomsa-3Mj67FVYRBBoK3oINg)
 
 ***
 
