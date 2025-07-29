@@ -89,7 +89,7 @@ The table is spelled fully lower case in PreGame loading, so `customparams` in U
 
 Bar models are stored in a proprietary file format, `.S3O`, but we also support (wip) the `.DAE` file format for skinned meshes.<br>
 S3O stores and defines not only the meshe (3d model), but also:
-- the object hierarchy (toros has arm and arm has hand)
+- the object hierarchy (torso has arm and arm has hand)
 - ambient occlusion (cheaper pre-caculated shadows)
 - the unit's texture 1 (faction textures + teamcolor in alpha) and texture 2 (material properties: roughness, reflectiveness, and glow)<br>
 	Unit Normals unfortunately need to be pointed to in the Unit Def file in the Custom Params
