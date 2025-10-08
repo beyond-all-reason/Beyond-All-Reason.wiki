@@ -71,6 +71,11 @@ https://www.beyondallreason.info/
 ### Testing & Framework / Documentation
 - https://github.com/beyond-all-reason/Beyond-All-Reason/wiki/Writing-tests-for-the-test-runner
 
+### A Study on Lua Performance
+- https://springrts.com/wiki/Lua_Performance <br>
+    It compares several methods of doing the same thing providing what is the fastest.<br>
+    For those who don't understand it, bigger number worse, slower.
+
 ### Gadget Profiling
 
 - For Gadget (and engine) Profiling you can use Tracy and Tracy Zones, see:<br>
