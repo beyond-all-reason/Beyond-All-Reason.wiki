@@ -13,6 +13,9 @@ flowchart LR
     D --> E["Autohost lobby<br/><code>!gameVersion</code>"]
 ```
 
+> [!IMPORTANT]
+> This flow is strictly for testing game changes intended to be releases in the main game. It's prohibited to use this functionality as a substitute for modding.
+
 ## Before you start
 
 Ensure the following requirements are met before you begin:
