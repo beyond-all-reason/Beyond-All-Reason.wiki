@@ -48,6 +48,8 @@ Ensure the following requirements are met before you begin:
      ```
 
   3. Submit the pull request and request review from `@PtaQQ` (or ping PtaQ on Discord).
+
+  After PR is merged, it might take up to 4 hours for your permissions to be available in new lobby rooms.
   </details>
 
 ## 1. Find the commit to test
